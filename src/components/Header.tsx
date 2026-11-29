@@ -1,0 +1,82 @@
+import {Download, Moon, Sun, UserPen} from 'lucide-react';
+import type {Theme} from '../hooks/useTheme';
+
+interface HeaderProps {
+  theme: Theme;
+  onToggleTheme: () => void;
+  onOpenNameModal: () => void;
+  hasName: boolean;
+  canInstallPWA: boolean;
+  onInstallPWA: () => void;
+}
+
+export const BRAND_LOGO_SRC =
+  '/assets/aistudio/Black_White_Minimalist_SImple_Fashion_Store_Logo_7ceaecad.png';
+
+export function Header({
+  theme,
+  onToggleTheme,
+  onOpenNameModal,
+  hasName,
+  canInstallPWA,
+  onInstallPWA,
+}: HeaderProps) {
+  return (
+    <header className="sticky top-0 z-30 border-b border-neutral-200/80 bg-neutral-100/85 backdrop-blur-md dark:border-neutral-800/80 dark:bg-[#0f0f0f]/85">
+      <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+        <a
+          href="/"
+          className="flex min-w-0 items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-950 dark:focus-visible:ring-white rounded-xl"
+        >
+          <img
+            src={BRAND_LOGO_SRC}
+            alt="Logotipo XivIoT Suite"
+            className="h-10 w-10 shrink-0 rounded-xl bg-[#1c1c1c] object-cover ring-1 ring-black/10 dark:ring-white/15 sm:h-11 sm:w-11"
+            referrerPolicy="no-referrer"
+          />
+          <span className="truncate text-base font-semibold tracking-tight text-neutral-950 dark:text-neutral-50 sm:text-lg whitespace-nowrap">
+            Suite de aplicaciones by XivIoT
+          </span>
+        </a>
+
+        <div className="flex shrink-0 items-center gap-2">
+          <button
+            type="button"
+            onClick={onOpenNameModal}
+            aria-label={hasName ? 'Cambiar tu nombre' : 'Configurar tu nombre'}
+            title={hasName ? 'Cambiar nombre' : 'Configurar nombre'}
+            className="flex h-11 w-11 items-center justify-center rounded-xl bg-white/80 text-neutral-800 ring-1 ring-black/10 backdrop-blur-md transition-colors duration-150 hover:bg-neutral-200/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-950 dark:bg-[#171717]/80 dark:text-neutral-200 dark:ring-white/15 dark:hover:bg-neutral-800 dark:focus-visible:ring-white"
+          >
+            <UserPen className="h-[18px] w-[18px]" aria-hidden="true" />
+          </button>
+
+          <button
+            type="button"
+            onClick={onToggleTheme}
+            aria-label={theme === 'dark' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'}
+            title={theme === 'dark' ? 'Modo claro' : 'Modo oscuro'}
+            className="flex h-11 w-11 items-center justify-center rounded-xl bg-white/80 text-neutral-800 ring-1 ring-black/10 backdrop-blur-md transition-colors duration-150 hover:bg-neutral-200/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-950 dark:bg-[#171717]/80 dark:text-neutral-200 dark:ring-white/15 dark:hover:bg-neutral-800 dark:focus-visible:ring-white"
+          >
+            {theme === 'dark' ? (
+              <Sun className="h-[18px] w-[18px]" aria-hidden="true" />
+            ) : (
+              <Moon className="h-[18px] w-[18px]" aria-hidden="true" />
+            )}
+          </button>
+
+          {canInstallPWA && (
+            <button
+              type="button"
+              onClick={onInstallPWA}
+              aria-label="Instalar aplicación"
+              title="Instalar en el dispositivo"
+              className="flex h-11 w-11 items-center justify-center rounded-xl bg-white/80 text-neutral-800 ring-1 ring-black/10 backdrop-blur-md transition-colors duration-150 hover:bg-neutral-200/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-950 dark:bg-[#171717]/80 dark:text-neutral-200 dark:ring-white/15 dark:hover:bg-neutral-800 dark:focus-visible:ring-white"
+            >
+              <Download className="h-[18px] w-[18px]" aria-hidden="true" />
+            </button>
+          )}
+        </div>
+      </div>
+    </header>
+  );
+}
