@@ -1,4 +1,4 @@
-export type AppId = 'radio' | 'rito' | 'combustible' | 'transporte' | 'prospecto' | 'juegos';
+export type AppId = 'radio' | 'rito' | 'combustible' | 'transporte' | 'prospecto' | 'juegos' | 'finanzas';
 
 export interface SuiteApp {
   id: AppId;
@@ -74,5 +74,14 @@ export const SUITE_APPS: SuiteApp[] = [
     category: 'Entretenimiento',
     route: '/juegos',
     keywords: ['juegos', 'videojuegos', 'partidas', 'ocio', 'entretenimiento', 'arcade'],
+  },
+  {
+    id: 'finanzas',
+    name: 'Finanzas by XivIoT',
+    url: 'https://xivitoo.github.io/finanzas',
+    description: 'Control de gastos, ingresos, presupuestos y seguimiento financiero personal.',
+    category: 'Economía personal',
+    route: '/finanzas',
+    keywords: ['finanzas', 'dinero', 'gastos', 'ingresos', 'presupuesto', 'ahorro', 'economía'],
   },
 ];

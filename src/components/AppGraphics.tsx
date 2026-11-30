@@ -128,6 +128,27 @@ export function AppIcon({id}: {id: AppId}) {
           <circle cx="17.5" cy="13" r="0.85" fill="currentColor" stroke="none" />
         </svg>
       );
+
+    case 'finanzas':
+      return (
+        <svg
+          className="h-6 w-6"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.85"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M3.5 19.5h17" />
+          <path d="M4.5 14.5 9.5 9.5l3.5 3.5 6.5-7" />
+          <path d="M15.5 6h4v4" />
+          <path d="M7 19.5v-2.5" />
+          <path d="M12 19.5v-4" />
+          <path d="M17 19.5v-6" />
+        </svg>
+      );
   }
 }
 
@@ -231,6 +252,23 @@ export function AppCornerPattern({id}: {id: AppId}) {
           <rect x="116" y="84" width="24" height="24" rx="4" stroke="currentColor" strokeWidth="1.5" />
           <rect x="84" y="116" width="24" height="24" rx="4" stroke="currentColor" strokeWidth="1.5" />
           <rect x="116" y="116" width="24" height="24" rx="12" stroke="currentColor" strokeWidth="1.5" />
+        </svg>
+      );
+
+    case 'finanzas':
+      return (
+        <svg
+          className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          viewBox="0 0 160 160"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path d="M34 134 72 96l26 22 44-48" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M124 70h18v18" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="44" y="122" width="12" height="24" rx="3" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="70" y="108" width="12" height="38" rx="3" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="96" y="116" width="12" height="30" rx="3" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="122" y="92" width="12" height="54" rx="3" stroke="currentColor" strokeWidth="1.5" />
         </svg>
       );
   }
