@@ -1,4 +1,4 @@
-export type AppId = 'radio' | 'rito' | 'combustible' | 'transporte' | 'prospecto';
+export type AppId = 'radio' | 'rito' | 'combustible' | 'transporte' | 'prospecto' | 'juegos';
 
 export interface SuiteApp {
   id: AppId;
@@ -24,10 +24,20 @@ export const SUITE_APPS: SuiteApp[] = [
     id: 'rito',
     name: 'Rito by XivIoT',
     url: 'https://xivitoo.github.io/rito',
-    description: 'Rutinas, hábitos y seguimiento diario con enfoque minimalista.',
-    category: 'Hábitos y rutinas',
+    description: 'Calendario de competiciones, partidos y estadísticas de League of Legends y Valorant.',
+    category: 'Esports y estadísticas',
     route: '/rito',
-    keywords: ['rito', 'hábitos', 'rutinas', 'diario', 'seguimiento', 'productividad'],
+    keywords: [
+      'rito',
+      'riot',
+      'league of legends',
+      'lol',
+      'valorant',
+      'esports',
+      'calendario',
+      'competiciones',
+      'estadísticas',
+    ],
   },
   {
     id: 'combustible',
@@ -55,5 +65,14 @@ export const SUITE_APPS: SuiteApp[] = [
     category: 'Salud e información',
     route: '/prospecto',
     keywords: ['prospecto', 'medicamentos', 'salud', 'farmacia', 'cima', 'dosis'],
+  },
+  {
+    id: 'juegos',
+    name: 'Juegos by XivIoT',
+    url: 'https://xivitoo.github.io/juegos',
+    description: 'Catálogo de juegos web minimalistas y partidas rápidas en cualquier dispositivo.',
+    category: 'Entretenimiento',
+    route: '/juegos',
+    keywords: ['juegos', 'videojuegos', 'partidas', 'ocio', 'entretenimiento', 'arcade'],
   },
 ];

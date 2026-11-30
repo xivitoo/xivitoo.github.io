@@ -36,10 +36,13 @@ export function AppIcon({id}: {id: AppId}) {
           strokeLinejoin="round"
           aria-hidden="true"
         >
-          <path d="M12 3c.5 3-2 4.8-2 7.5a3.5 3.5 0 0 0 7 0c0-1.5-.8-3-2-4.2" />
-          <path d="M12 3C8.5 5.6 6.5 9.1 6.5 12.2a5.5 5.5 0 0 0 11 0c0-3.2-1.8-6.4-5.5-9.2Z" />
-          <path d="M6 20.5h12" />
-          <path d="M9 17.5h6" />
+          <rect x="3.5" y="5" width="17" height="15.5" rx="2.5" />
+          <path d="M8 3v3.5" />
+          <path d="M16 3v3.5" />
+          <path d="M3.5 9.5h17" />
+          <path d="M8 16.5v-2.2" />
+          <path d="M12 16.5v-4.2" />
+          <path d="M16 16.5v-3.2" />
         </svg>
       );
 
@@ -105,6 +108,26 @@ export function AppIcon({id}: {id: AppId}) {
           <path d="M8.5 18.5h7" />
         </svg>
       );
+
+    case 'juegos':
+      return (
+        <svg
+          className="h-6 w-6"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.85"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M6.5 7.5h11a4.5 4.5 0 0 1 4.4 5.4l-.8 3.6a2.3 2.3 0 0 1-4 1l-1.9-2.1a1.5 1.5 0 0 0-1.1-.5H9.9a1.5 1.5 0 0 0-1.1.5l-1.9 2.1a2.3 2.3 0 0 1-4-1l-.8-3.6a4.5 4.5 0 0 1 4.4-5.4Z" />
+          <path d="M8 10.5v3" />
+          <path d="M6.5 12h3" />
+          <circle cx="15.5" cy="11" r="0.85" fill="currentColor" stroke="none" />
+          <circle cx="17.5" cy="13" r="0.85" fill="currentColor" stroke="none" />
+        </svg>
+      );
   }
 }
 
@@ -133,10 +156,11 @@ export function AppCornerPattern({id}: {id: AppId}) {
           fill="none"
           aria-hidden="true"
         >
-          <rect x="44" y="114" width="96" height="12" rx="6" stroke="currentColor" strokeWidth="1.5" />
-          <rect x="64" y="92" width="76" height="12" rx="6" stroke="currentColor" strokeWidth="1.5" />
-          <rect x="84" y="70" width="56" height="12" rx="6" stroke="currentColor" strokeWidth="1.5" />
-          <rect x="104" y="48" width="36" height="12" rx="6" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M36 62h38v28H36" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M36 106h38v28H36" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M74 76h34v44H74" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M108 98h38" stroke="currentColor" strokeWidth="1.5" />
+          <circle cx="146" cy="98" r="4" stroke="currentColor" strokeWidth="1.5" />
         </svg>
       );
 
@@ -188,6 +212,25 @@ export function AppCornerPattern({id}: {id: AppId}) {
           <circle cx="54" cy="114" r="3" fill="currentColor" />
           <circle cx="54" cy="130" r="3" fill="currentColor" />
           <circle cx="70" cy="130" r="3" fill="currentColor" />
+        </svg>
+      );
+
+    case 'juegos':
+      return (
+        <svg
+          className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          viewBox="0 0 160 160"
+          fill="none"
+          aria-hidden="true"
+        >
+          <rect x="52" y="52" width="24" height="24" rx="4" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="84" y="52" width="24" height="24" rx="4" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="116" y="52" width="24" height="24" rx="4" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="52" y="84" width="24" height="24" rx="4" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="84" y="84" width="24" height="24" rx="12" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="116" y="84" width="24" height="24" rx="4" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="84" y="116" width="24" height="24" rx="4" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="116" y="116" width="24" height="24" rx="12" stroke="currentColor" strokeWidth="1.5" />
         </svg>
       );
   }
