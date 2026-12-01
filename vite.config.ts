@@ -25,11 +25,12 @@ export default defineConfig(() => {
         ],
         manifest: {
           id: '/',
-          name: 'Aplicaciones by XivIoT',
+          name: 'Suite de aplicaciones by XivIoT',
           short_name: 'XivIoT Suite',
           description:
-            'Suite y lanzador personal de aplicaciones web progresivas by XivIoT: Radio, Rito, Combustible, Transporte Público Granada y Prospecto.',
+            'Suite de aplicaciones by XivIoT: lanzador personal con acceso directo a Radio, Rito, Combustible, Transporte Público Granada, Prospecto, Juegos y Finanzas.',
           lang: 'es',
+          categories: ['utilities', 'productivity', 'lifestyle'],
           theme_color: '#f5f5f5',
           background_color: '#0f0f0f',
           display: 'standalone',

@@ -83,7 +83,7 @@ export function NameModal({
         <div className="flex flex-col items-start">
           <img
             src={BRAND_LOGO_SRC}
-            alt="XivIoT Suite"
+            alt="Suite de aplicaciones by XivIoT"
             className="h-14 w-14 rounded-2xl bg-[#1c1c1c] object-cover ring-1 ring-black/10 dark:ring-white/15"
             referrerPolicy="no-referrer"
           />
