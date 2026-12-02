@@ -3,6 +3,7 @@ import {useCallback, useMemo, useState} from 'react';
 import {AppCard} from './components/AppCard';
 import {BRAND_LOGO_SRC, Header} from './components/Header';
 import {IOSInstallModal} from './components/IOSInstallModal';
+import {KofiFooterButton, KofiNotification} from './components/KofiDonation';
 import {NameModal} from './components/NameModal';
 import {WelcomeSection} from './components/WelcomeSection';
 import {SUITE_APPS, type AppId} from './data/apps';
@@ -289,7 +290,7 @@ export default function App() {
         </section>
       </main>
 
-      <footer className="mx-auto flex w-full max-w-5xl items-center justify-between gap-4 border-t border-neutral-200/80 px-4 py-5 text-xs text-neutral-500 dark:border-neutral-800/80 dark:text-neutral-400 sm:px-6 lg:px-8">
+      <footer className="mx-auto flex w-full max-w-5xl flex-col gap-3 border-t border-neutral-200/80 px-4 py-5 text-xs text-neutral-500 dark:border-neutral-800/80 dark:text-neutral-400 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
         <div className="flex items-center gap-2.5">
           <img
             src={BRAND_LOGO_SRC}
@@ -301,13 +302,19 @@ export default function App() {
             Suite de aplicaciones by XivIoT
           </span>
         </div>
-        <a
-          href="https://xivitoo.github.io/"
-          className="font-mono tabular-nums transition-colors hover:text-neutral-950 dark:hover:text-white"
-        >
-          xivitoo.github.io
-        </a>
+
+        <div className="flex items-center justify-between gap-4 sm:justify-end">
+          <KofiFooterButton />
+          <a
+            href="https://xivitoo.github.io/"
+            className="font-mono tabular-nums transition-colors hover:text-neutral-950 dark:hover:text-white"
+          >
+            xivitoo.github.io
+          </a>
+        </div>
       </footer>
+
+      <KofiNotification />
 
       {!isOnline && (
         <div
