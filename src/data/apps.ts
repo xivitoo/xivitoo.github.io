@@ -1,4 +1,16 @@
-export type AppId = 'radio' | 'rito' | 'combustible' | 'transporte' | 'prospecto' | 'juegos' | 'finanzas';
+export type AppId =
+  | 'radio'
+  | 'rito'
+  | 'combustible'
+  | 'transporte'
+  | 'prospecto'
+  | 'juegos'
+  | 'finanzas'
+  | 'festivos'
+  | 'biblioteca'
+  | 'luz'
+  | 'tiempo'
+  | 'alimentos';
 
 export interface SuiteApp {
   id: AppId;
@@ -83,5 +95,50 @@ export const SUITE_APPS: SuiteApp[] = [
     category: 'Economía personal',
     route: '/finanzas',
     keywords: ['finanzas', 'dinero', 'gastos', 'ingresos', 'presupuesto', 'ahorro', 'economía'],
+  },
+  {
+    id: 'festivos',
+    name: 'Festivos by XivIoT',
+    url: 'https://xivitoo.github.io/festivos',
+    description: 'Calendario anual de festivos nacionales, regionales y locales con detección de puentes y consulta offline.',
+    category: 'Calendario y puentes',
+    route: '/festivos',
+    keywords: ['festivos', 'calendario', 'puentes', 'vacaciones', 'nager', 'días no laborables', 'offline'],
+  },
+  {
+    id: 'biblioteca',
+    name: 'Biblioteca by XivIoT',
+    url: 'https://xivitoo.github.io/bilbioteca',
+    description: 'Catálogo personal de libros con escáner ISBN, Open Library, notas, préstamos y acceso sin conexión.',
+    category: 'Lectura y catálogo',
+    route: '/bilbioteca',
+    keywords: ['biblioteca', 'bilbioteca', 'libros', 'isbn', 'lectura', 'open library', 'préstamos', 'reseñas'],
+  },
+  {
+    id: 'luz',
+    name: 'Luz by XivIoT',
+    url: 'https://xivitoo.github.io/luz',
+    description: 'Precio de la electricidad hora a hora, franjas baratas y calculadora de consumo sin conexión.',
+    category: 'Energía y ahorro',
+    route: '/luz',
+    keywords: ['luz', 'electricidad', 'pvpc', 'redata', 'elecz', 'tarifa', 'franjas', 'consumo', 'electrodomésticos'],
+  },
+  {
+    id: 'tiempo',
+    name: 'Tiempo by XivIoT',
+    url: 'https://xivitoo.github.io/tiempo',
+    description: 'Previsión meteorológica minimalista con Open-Meteo, ciudades favoritas, viento, UV y caché offline.',
+    category: 'Meteorología',
+    route: '/tiempo',
+    keywords: ['tiempo', 'clima', 'previsión', 'lluvia', 'temperatura', 'viento', 'uv', 'open-meteo'],
+  },
+  {
+    id: 'alimentos',
+    name: 'Alimentos by XivIoT',
+    url: 'https://xivitoo.github.io/alimentos',
+    description: 'Escáner de códigos de barras con Open Food Facts, alertas de alérgenos e historial local para el súper.',
+    category: 'Nutrición y compra',
+    route: '/alimentos',
+    keywords: ['alimentos', 'supermercado', 'código de barras', 'escáner', 'open food facts', 'alérgenos', 'gluten', 'lactosa'],
   },
 ];

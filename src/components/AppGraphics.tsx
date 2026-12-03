@@ -149,6 +149,110 @@ export function AppIcon({id}: {id: AppId}) {
           <path d="M17 19.5v-6" />
         </svg>
       );
+
+    case 'festivos':
+      return (
+        <svg
+          className="h-6 w-6"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.85"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <rect x="3.5" y="5" width="17" height="15.5" rx="2.5" />
+          <path d="M8 3v3.5" />
+          <path d="M16 3v3.5" />
+          <path d="M3.5 9.5h17" />
+          <path d="M8 14.5h2.5" />
+          <path d="M13.5 14.5H16" />
+          <path d="M10.5 14.5c.8-1.4 2.2-1.4 3 0" />
+          <circle cx="8" cy="17.5" r="0.8" fill="currentColor" stroke="none" />
+          <circle cx="16" cy="17.5" r="0.8" fill="currentColor" stroke="none" />
+        </svg>
+      );
+
+    case 'biblioteca':
+      return (
+        <svg
+          className="h-6 w-6"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.85"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z" />
+          <path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H13v17h4.5a2.5 2.5 0 0 1 2.5 2V5.5Z" />
+          <path d="M15.5 3v6l1.5-1.2L18.5 9V3" />
+        </svg>
+      );
+
+    case 'luz':
+      return (
+        <svg
+          className="h-6 w-6"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.85"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M13 2.5 5.5 13h5.5l-1 8.5L18.5 11H13V2.5Z" />
+        </svg>
+      );
+
+    case 'tiempo':
+      return (
+        <svg
+          className="h-6 w-6"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.85"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="9.5" cy="9" r="3" />
+          <path d="M9.5 3.5v1" />
+          <path d="M4 9h1" />
+          <path d="M5.6 5.1l.7.7" />
+          <path d="M13.4 5.1l-.7.7" />
+          <path d="M7.5 17.5h9a3.25 3.25 0 0 0 .4-6.48A4.5 4.5 0 0 0 8.2 12a2.75 2.75 0 0 0-.7 5.5Z" />
+          <path d="M9 20.5h6" />
+        </svg>
+      );
+
+    case 'alimentos':
+      return (
+        <svg
+          className="h-6 w-6"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.85"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M3.5 7V5a1.5 1.5 0 0 1 1.5-1.5h2" />
+          <path d="M17 3.5h2A1.5 1.5 0 0 1 20.5 5v2" />
+          <path d="M20.5 17v2a1.5 1.5 0 0 1-1.5 1.5h-2" />
+          <path d="M7 20.5H5A1.5 1.5 0 0 1 3.5 19v-2" />
+          <path d="M7 8v8" />
+          <path d="M10 8v8" />
+          <path d="M13.5 8v8" />
+          <path d="M17 8v8" />
+          <path d="M5 12h14" />
+        </svg>
+      );
   }
 }
 
@@ -269,6 +373,89 @@ export function AppCornerPattern({id}: {id: AppId}) {
           <rect x="70" y="108" width="12" height="38" rx="3" stroke="currentColor" strokeWidth="1.5" />
           <rect x="96" y="116" width="12" height="30" rx="3" stroke="currentColor" strokeWidth="1.5" />
           <rect x="122" y="92" width="12" height="54" rx="3" stroke="currentColor" strokeWidth="1.5" />
+        </svg>
+      );
+
+    case 'festivos':
+      return (
+        <svg
+          className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          viewBox="0 0 160 160"
+          fill="none"
+          aria-hidden="true"
+        >
+          <rect x="46" y="46" width="22" height="22" rx="4" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="78" y="46" width="22" height="22" rx="4" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="110" y="46" width="22" height="22" rx="4" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="46" y="78" width="54" height="22" rx="11" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="110" y="78" width="22" height="22" rx="4" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="46" y="110" width="22" height="22" rx="4" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="78" y="110" width="54" height="22" rx="11" stroke="currentColor" strokeWidth="1.5" />
+        </svg>
+      );
+
+    case 'biblioteca':
+      return (
+        <svg
+          className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          viewBox="0 0 160 160"
+          fill="none"
+          aria-hidden="true"
+        >
+          <rect x="46" y="64" width="16" height="82" rx="3" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="68" y="48" width="18" height="98" rx="3" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="92" y="58" width="16" height="88" rx="3" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="114" y="40" width="20" height="106" rx="3" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M36 146h112" stroke="currentColor" strokeWidth="1.5" />
+        </svg>
+      );
+
+    case 'luz':
+      return (
+        <svg
+          className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          viewBox="0 0 160 160"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path d="M28 118h20V94h18v24h18V66h18v52h18V82h20" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M28 134h112" stroke="currentColor" strokeWidth="1.5" strokeDasharray="4 4" />
+          <path d="M114 34 94 62h16l-4 22 20-28h-16l4-22Z" stroke="currentColor" strokeWidth="1.5" />
+        </svg>
+      );
+
+    case 'tiempo':
+      return (
+        <svg
+          className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          viewBox="0 0 160 160"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path d="M36 86c22-18 42 18 64 0s34-14 48-2" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M36 108c22-18 42 18 64 0s34-14 48-2" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M36 130c22-18 42 18 64 0s34-14 48-2" stroke="currentColor" strokeWidth="1.5" />
+          <circle cx="118" cy="54" r="16" stroke="currentColor" strokeWidth="1.5" />
+        </svg>
+      );
+
+    case 'alimentos':
+      return (
+        <svg
+          className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          viewBox="0 0 160 160"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path d="M46 54v80" stroke="currentColor" strokeWidth="3" />
+          <path d="M58 54v80" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M70 54v80" stroke="currentColor" strokeWidth="4" />
+          <path d="M84 54v80" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M96 54v80" stroke="currentColor" strokeWidth="3" />
+          <path d="M110 54v80" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M120 54v80" stroke="currentColor" strokeWidth="4" />
+          <path d="M134 54v80" stroke="currentColor" strokeWidth="2" />
+          <path d="M34 94h114" stroke="currentColor" strokeWidth="1.5" strokeDasharray="5 4" />
         </svg>
       );
   }
