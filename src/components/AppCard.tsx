@@ -18,18 +18,28 @@ export function AppCard({
   onLaunch,
 }: AppCardProps) {
   return (
-    <article className="group relative flex min-h-[196px] flex-col justify-between overflow-hidden rounded-2xl border border-neutral-200 bg-white p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-neutral-400 dark:border-neutral-800 dark:bg-[#171717] dark:hover:border-neutral-600">
+    <article className="group relative flex min-h-[196px] cursor-pointer flex-col justify-between overflow-hidden rounded-2xl border border-neutral-200 bg-white p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-neutral-400 dark:border-neutral-800 dark:bg-[#171717] dark:hover:border-neutral-600">
+      <a
+        href={app.url}
+        onClick={() => onLaunch(app.id)}
+        aria-label={`Abrir ${app.name}`}
+        className="absolute inset-0 z-10 rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-neutral-950 dark:focus-visible:ring-white"
+      />
+
       <AppCornerPattern id={app.id} />
 
-      <div className="relative flex items-start justify-between gap-3">
+      <div className="pointer-events-none relative flex items-start justify-between gap-3">
         <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-neutral-950 text-white transition-transform duration-200 group-hover:scale-[1.03] dark:bg-white dark:text-neutral-950">
           <AppIcon id={app.id} />
         </div>
 
-        <div className="relative z-10 flex items-center gap-1">
+        <div className="pointer-events-auto relative z-20 flex items-center gap-1">
           <button
             type="button"
-            onClick={() => onTogglePin(app.id)}
+            onClick={(e) => {
+              e.stopPropagation();
+              onTogglePin(app.id);
+            }}
             aria-label={isPinned ? `Desfijar ${app.name}` : `Fijar ${app.name}`}
             aria-pressed={isPinned}
             title={isPinned ? 'Quitar de fijadas' : 'Fijar aplicación'}
@@ -50,7 +60,10 @@ export function AppCard({
             href={app.url}
             target="_blank"
             rel="noopener noreferrer"
-            onClick={() => onLaunch(app.id)}
+            onClick={(e) => {
+              e.stopPropagation();
+              onLaunch(app.id);
+            }}
             aria-label={`Abrir ${app.name} en una pestaña nueva`}
             title="Abrir en nueva pestaña"
             className="flex h-11 w-11 items-center justify-center rounded-xl text-neutral-400 transition-colors duration-150 hover:bg-neutral-100 hover:text-neutral-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-950 dark:text-neutral-500 dark:hover:bg-neutral-800 dark:hover:text-white dark:focus-visible:ring-white"
@@ -60,22 +73,16 @@ export function AppCard({
         </div>
       </div>
 
-      <div className="relative mt-5">
+      <div className="pointer-events-none relative mt-5">
         <h2 className="text-base font-semibold tracking-tight text-neutral-950 dark:text-neutral-50">
-          <a
-            href={app.url}
-            onClick={() => onLaunch(app.id)}
-            className="after:absolute after:inset-0 focus-visible:outline-none"
-          >
-            {app.name}
-          </a>
+          {app.name}
         </h2>
         <p className="mt-1.5 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
           {app.description}
         </p>
       </div>
 
-      <div className="relative mt-5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-neutral-500 dark:text-neutral-400">
+      <div className="pointer-events-none relative mt-5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-neutral-500 dark:text-neutral-400">
         <span>{app.category}</span>
         <span aria-hidden="true">·</span>
         <span className="font-mono tabular-nums text-neutral-700 dark:text-neutral-300">
