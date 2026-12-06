@@ -1,73 +1,86 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://xivitoo.github.io/</loc>
+    <loc>https://xiviot.com/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://xivitoo.github.io/radio</loc>
+    <loc>https://xiviot.com/radio</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://xivitoo.github.io/rito</loc>
+    <loc>https://xiviot.com/rito</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://xivitoo.github.io/combustible</loc>
+    <loc>https://xiviot.com/combustible</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://xivitoo.github.io/transporte</loc>
+    <loc>https://xiviot.com/transporte</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://xivitoo.github.io/prospecto</loc>
+    <loc>https://xiviot.com/prospecto</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://xivitoo.github.io/juegos</loc>
+    <loc>https://xiviot.com/juegos</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://xivitoo.github.io/finanzas</loc>
+    <loc>https://xiviot.com/finanzas</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://xivitoo.github.io/festivos</loc>
+    <loc>https://xiviot.com/festivos</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://xivitoo.github.io/bilbioteca</loc>
+    <loc>https://xiviot.com/bilbioteca</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://xivitoo.github.io/luz</loc>
+    <loc>https://xiviot.com/luz</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://xivitoo.github.io/tiempo</loc>
+    <loc>https://xiviot.com/tiempo</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://xivitoo.github.io/alimentos</loc>
+    <loc>https://xiviot.com/alimentos</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://xivitoo.github.io/briscatro</loc>
+    <loc>https://xiviot.com/briscatro</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

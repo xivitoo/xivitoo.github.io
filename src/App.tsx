@@ -306,10 +306,10 @@ export default function App() {
         <div className="flex items-center justify-between gap-4 sm:justify-end">
           <KofiFooterButton />
           <a
-            href="https://xivitoo.github.io/"
+            href="https://xiviot.com/"
             className="font-mono tabular-nums transition-colors hover:text-neutral-950 dark:hover:text-white"
           >
-            xivitoo.github.io
+            xiviot.com
           </a>
         </div>
       </footer>
