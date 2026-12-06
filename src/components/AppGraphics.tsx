@@ -253,6 +253,26 @@ export function AppIcon({id}: {id: AppId}) {
           <path d="M5 12h14" />
         </svg>
       );
+
+    case 'briscatro':
+      return (
+        <svg
+          className="h-6 w-6"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.85"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <rect x="4" y="5" width="11" height="15.5" rx="2" transform="rotate(-8 9.5 12.75)" />
+          <rect x="9.5" y="3.5" width="11" height="15.5" rx="2" />
+          <circle cx="15" cy="11.25" r="2.2" />
+          <path d="M15 7.5v1" />
+          <path d="M15 14v1" />
+        </svg>
+      );
   }
 }
 
@@ -456,6 +476,21 @@ export function AppCornerPattern({id}: {id: AppId}) {
           <path d="M120 54v80" stroke="currentColor" strokeWidth="4" />
           <path d="M134 54v80" stroke="currentColor" strokeWidth="2" />
           <path d="M34 94h114" stroke="currentColor" strokeWidth="1.5" strokeDasharray="5 4" />
+        </svg>
+      );
+
+    case 'briscatro':
+      return (
+        <svg
+          className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          viewBox="0 0 160 160"
+          fill="none"
+          aria-hidden="true"
+        >
+          <rect x="44" y="64" width="52" height="74" rx="8" transform="rotate(-12 70 101)" stroke="currentColor" strokeWidth="1.5" />
+          <rect x="78" y="48" width="56" height="80" rx="8" stroke="currentColor" strokeWidth="1.5" />
+          <circle cx="106" cy="88" r="14" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M106 66v8M106 102v8M84 88h8M120 88h8" stroke="currentColor" strokeWidth="1.5" />
         </svg>
       );
   }

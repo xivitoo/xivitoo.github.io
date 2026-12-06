@@ -28,7 +28,7 @@ export default defineConfig(() => {
           name: 'Suite de aplicaciones by XivIoT',
           short_name: 'XivIoT Suite',
           description:
-            'Suite de aplicaciones by XivIoT: lanzador personal con acceso directo a Radio, Rito, Combustible, Transporte Público Granada, Prospecto, Juegos, Finanzas, Festivos, Biblioteca, Luz, Tiempo y Alimentos.',
+            'Suite de aplicaciones by XivIoT: lanzador personal con acceso directo a Radio, Rito, Combustible, Transporte Público Granada, Prospecto, Juegos, Finanzas, Festivos, Biblioteca, Luz, Tiempo, Alimentos y Briscatro.',
           lang: 'es',
           categories: ['utilities', 'productivity', 'lifestyle'],
           theme_color: '#f5f5f5',

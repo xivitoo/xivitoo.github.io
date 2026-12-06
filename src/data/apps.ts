@@ -10,7 +10,8 @@ export type AppId =
   | 'biblioteca'
   | 'luz'
   | 'tiempo'
-  | 'alimentos';
+  | 'alimentos'
+  | 'briscatro';
 
 export interface SuiteApp {
   id: AppId;
@@ -140,5 +141,14 @@ export const SUITE_APPS: SuiteApp[] = [
     category: 'Nutrición y compra',
     route: '/alimentos',
     keywords: ['alimentos', 'supermercado', 'código de barras', 'escáner', 'open food facts', 'alérgenos', 'gluten', 'lactosa'],
+  },
+  {
+    id: 'briscatro',
+    name: 'Briscatro by XivIoT',
+    url: 'https://xivitoo.github.io/briscatro',
+    description: 'Juego de cartas táctico basado en la brisca española con combos, comodines y nuevas mecánicas.',
+    category: 'Juego de cartas',
+    route: '/briscatro',
+    keywords: ['briscatro', 'brisca', 'cartas', 'baraja española', 'estrategia', 'combos', 'comodines', 'juego'],
   },
 ];
