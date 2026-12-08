@@ -1,18 +1,18 @@
 export type AppId =
-  | 'radio'
-  | 'rito'
   | 'combustible'
   | 'transporte'
-  | 'prospecto'
+  | 'radio'
   | 'juegos'
+  | 'briscatro'
+  | 'savedemocracy'
   | 'finanzas'
-  | 'festivos'
-  | 'biblioteca'
   | 'luz'
   | 'tiempo'
   | 'alimentos'
-  | 'briscatro'
-  | 'savedemocracy';
+  | 'biblioteca'
+  | 'festivos'
+  | 'prospecto'
+  | 'rito';
 
 export interface SuiteApp {
   id: AppId;
@@ -25,34 +25,6 @@ export interface SuiteApp {
 }
 
 export const SUITE_APPS: SuiteApp[] = [
-  {
-    id: 'radio',
-    name: 'Radio by XivIoT',
-    url: 'https://xiviot.com/radio',
-    description: 'Emisoras en directo, búsqueda global y reproducción continua.',
-    category: 'Audio en directo',
-    route: '/radio',
-    keywords: ['radio', 'audio', 'emisoras', 'música', 'directo', 'streaming'],
-  },
-  {
-    id: 'rito',
-    name: 'Rito by XivIoT',
-    url: 'https://xiviot.com/rito',
-    description: 'Calendario de competiciones, partidos y estadísticas de League of Legends y Valorant.',
-    category: 'Esports y estadísticas',
-    route: '/rito',
-    keywords: [
-      'rito',
-      'riot',
-      'league of legends',
-      'lol',
-      'valorant',
-      'esports',
-      'calendario',
-      'competiciones',
-      'estadísticas',
-    ],
-  },
   {
     id: 'combustible',
     name: 'Combustible by XivIoT',
@@ -72,13 +44,13 @@ export const SUITE_APPS: SuiteApp[] = [
     keywords: ['transporte', 'granada', 'autobús', 'metro', 'tranvía', 'paradas', 'líneas'],
   },
   {
-    id: 'prospecto',
-    name: 'Prospecto by XivIoT',
-    url: 'https://xiviot.com/prospecto',
-    description: 'Consulta rápida y clara de prospectos y medicamentos.',
-    category: 'Salud e información',
-    route: '/prospecto',
-    keywords: ['prospecto', 'medicamentos', 'salud', 'farmacia', 'cima', 'dosis'],
+    id: 'radio',
+    name: 'Radio by XivIoT',
+    url: 'https://xiviot.com/radio',
+    description: 'Emisoras en directo, búsqueda global y reproducción continua.',
+    category: 'Audio en directo',
+    route: '/radio',
+    keywords: ['radio', 'audio', 'emisoras', 'música', 'directo', 'streaming'],
   },
   {
     id: 'juegos',
@@ -90,6 +62,34 @@ export const SUITE_APPS: SuiteApp[] = [
     keywords: ['juegos', 'videojuegos', 'partidas', 'ocio', 'entretenimiento', 'arcade'],
   },
   {
+    id: 'briscatro',
+    name: 'Briscatro by XivIoT',
+    url: 'https://xiviot.com/briscatro',
+    description: 'Juego de cartas táctico basado en la brisca española con combos, comodines y nuevas mecánicas.',
+    category: 'Juego de cartas',
+    route: '/briscatro',
+    keywords: ['briscatro', 'brisca', 'cartas', 'baraja española', 'estrategia', 'combos', 'comodines', 'juego'],
+  },
+  {
+    id: 'savedemocracy',
+    name: 'Save Democracy by XivIoT',
+    url: 'https://xiviot.com/savedemocracy',
+    description: 'Juego de rol y simulación política global al estilo Plague Inc. para expandir o defender la democracia.',
+    category: 'Rol y simulación',
+    route: '/savedemocracy',
+    keywords: [
+      'save democracy',
+      'savedemocracy',
+      'democracia',
+      'política',
+      'simulación',
+      'rol',
+      'estrategia',
+      'plague',
+      'juego',
+    ],
+  },
+  {
     id: 'finanzas',
     name: 'Finanzas by XivIoT',
     url: 'https://xiviot.com/finanzas',
@@ -97,24 +97,6 @@ export const SUITE_APPS: SuiteApp[] = [
     category: 'Economía personal',
     route: '/finanzas',
     keywords: ['finanzas', 'dinero', 'gastos', 'ingresos', 'presupuesto', 'ahorro', 'economía'],
-  },
-  {
-    id: 'festivos',
-    name: 'Festivos by XivIoT',
-    url: 'https://xiviot.com/festivos',
-    description: 'Calendario anual de festivos nacionales, regionales y locales con detección de puentes y consulta offline.',
-    category: 'Calendario y puentes',
-    route: '/festivos',
-    keywords: ['festivos', 'calendario', 'puentes', 'vacaciones', 'nager', 'días no laborables', 'offline'],
-  },
-  {
-    id: 'biblioteca',
-    name: 'Biblioteca by XivIoT',
-    url: 'https://xiviot.com/bilbioteca',
-    description: 'Catálogo personal de libros con escáner ISBN, Open Library, notas, préstamos y acceso sin conexión.',
-    category: 'Lectura y catálogo',
-    route: '/bilbioteca',
-    keywords: ['biblioteca', 'bilbioteca', 'libros', 'isbn', 'lectura', 'open library', 'préstamos', 'reseñas'],
   },
   {
     id: 'luz',
@@ -144,31 +126,49 @@ export const SUITE_APPS: SuiteApp[] = [
     keywords: ['alimentos', 'supermercado', 'código de barras', 'escáner', 'open food facts', 'alérgenos', 'gluten', 'lactosa'],
   },
   {
-    id: 'briscatro',
-    name: 'Briscatro by XivIoT',
-    url: 'https://xiviot.com/briscatro',
-    description: 'Juego de cartas táctico basado en la brisca española con combos, comodines y nuevas mecánicas.',
-    category: 'Juego de cartas',
-    route: '/briscatro',
-    keywords: ['briscatro', 'brisca', 'cartas', 'baraja española', 'estrategia', 'combos', 'comodines', 'juego'],
+    id: 'biblioteca',
+    name: 'Biblioteca by XivIoT',
+    url: 'https://xiviot.com/bilbioteca',
+    description: 'Catálogo personal de libros con escáner ISBN, Open Library, notas, préstamos y acceso sin conexión.',
+    category: 'Lectura y catálogo',
+    route: '/bilbioteca',
+    keywords: ['biblioteca', 'bilbioteca', 'libros', 'isbn', 'lectura', 'open library', 'préstamos', 'reseñas'],
   },
   {
-    id: 'savedemocracy',
-    name: 'Save Democracy by XivIoT',
-    url: 'https://xiviot.com/savedemocracy',
-    description: 'Juego de rol y simulación política global al estilo Plague Inc. para expandir o defender la democracia.',
-    category: 'Rol y simulación',
-    route: '/savedemocracy',
+    id: 'festivos',
+    name: 'Festivos by XivIoT',
+    url: 'https://xiviot.com/festivos',
+    description: 'Calendario anual de festivos nacionales, regionales y locales con detección de puentes y consulta offline.',
+    category: 'Calendario y puentes',
+    route: '/festivos',
+    keywords: ['festivos', 'calendario', 'puentes', 'vacaciones', 'nager', 'días no laborables', 'offline'],
+  },
+  {
+    id: 'prospecto',
+    name: 'Prospecto by XivIoT',
+    url: 'https://xiviot.com/prospecto',
+    description: 'Consulta rápida y clara de prospectos y medicamentos.',
+    category: 'Salud e información',
+    route: '/prospecto',
+    keywords: ['prospecto', 'medicamentos', 'salud', 'farmacia', 'cima', 'dosis'],
+  },
+  {
+    id: 'rito',
+    name: 'Rito by XivIoT',
+    url: 'https://xiviot.com/rito',
+    description: 'Calendario de competiciones, partidos y estadísticas de League of Legends y Valorant.',
+    category: 'Esports y estadísticas',
+    route: '/rito',
     keywords: [
-      'save democracy',
-      'savedemocracy',
-      'democracia',
-      'política',
-      'simulación',
-      'rol',
-      'estrategia',
-      'plague',
-      'juego',
+      'rito',
+      'riot',
+      'league of legends',
+      'lol',
+      'valorant',
+      'esports',
+      'calendario',
+      'competiciones',
+      'estadísticas',
     ],
   },
 ];
