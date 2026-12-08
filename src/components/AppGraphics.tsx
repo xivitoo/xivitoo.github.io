@@ -273,6 +273,28 @@ export function AppIcon({id}: {id: AppId}) {
           <path d="M15 14v1" />
         </svg>
       );
+
+    case 'savedemocracy':
+      return (
+        <svg
+          className="h-6 w-6"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.85"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M4 9.5 12 4l8 5.5" />
+          <path d="M5 9.5h14" />
+          <path d="M7 9.5v7.5" />
+          <path d="M12 9.5v7.5" />
+          <path d="M17 9.5v7.5" />
+          <path d="M4 17h16" />
+          <path d="M3 20h18" />
+        </svg>
+      );
   }
 }
 
@@ -491,6 +513,25 @@ export function AppCornerPattern({id}: {id: AppId}) {
           <rect x="78" y="48" width="56" height="80" rx="8" stroke="currentColor" strokeWidth="1.5" />
           <circle cx="106" cy="88" r="14" stroke="currentColor" strokeWidth="1.5" />
           <path d="M106 66v8M106 102v8M84 88h8M120 88h8" stroke="currentColor" strokeWidth="1.5" />
+        </svg>
+      );
+
+    case 'savedemocracy':
+      return (
+        <svg
+          className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          viewBox="0 0 160 160"
+          fill="none"
+          aria-hidden="true"
+        >
+          <circle cx="108" cy="108" r="42" stroke="currentColor" strokeWidth="1.5" />
+          <ellipse cx="108" cy="108" rx="20" ry="42" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M66 108h84" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M72 88h72" stroke="currentColor" strokeWidth="1.5" strokeDasharray="4 4" />
+          <path d="M72 128h72" stroke="currentColor" strokeWidth="1.5" strokeDasharray="4 4" />
+          <circle cx="88" cy="88" r="3.5" fill="currentColor" />
+          <circle cx="128" cy="108" r="3.5" fill="currentColor" />
+          <circle cx="96" cy="128" r="3.5" fill="currentColor" />
         </svg>
       );
   }

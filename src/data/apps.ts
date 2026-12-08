@@ -11,7 +11,8 @@ export type AppId =
   | 'luz'
   | 'tiempo'
   | 'alimentos'
-  | 'briscatro';
+  | 'briscatro'
+  | 'savedemocracy';
 
 export interface SuiteApp {
   id: AppId;
@@ -150,5 +151,24 @@ export const SUITE_APPS: SuiteApp[] = [
     category: 'Juego de cartas',
     route: '/briscatro',
     keywords: ['briscatro', 'brisca', 'cartas', 'baraja española', 'estrategia', 'combos', 'comodines', 'juego'],
+  },
+  {
+    id: 'savedemocracy',
+    name: 'Save Democracy by XivIoT',
+    url: 'https://xiviot.com/savedemocracy',
+    description: 'Juego de rol y simulación política global al estilo Plague Inc. para expandir o defender la democracia.',
+    category: 'Rol y simulación',
+    route: '/savedemocracy',
+    keywords: [
+      'save democracy',
+      'savedemocracy',
+      'democracia',
+      'política',
+      'simulación',
+      'rol',
+      'estrategia',
+      'plague',
+      'juego',
+    ],
   },
 ];

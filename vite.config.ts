@@ -28,7 +28,7 @@ export default defineConfig(() => {
           name: 'Suite de aplicaciones by XivIoT',
           short_name: 'XivIoT Suite',
           description:
-            'Suite de aplicaciones by XivIoT: 13 apps web gratuitas de radio, esports, combustible, transporte en Granada, medicamentos, finanzas, tiempo, luz y más.',
+            'Suite de aplicaciones by XivIoT: 14 apps web gratuitas de radio, esports, combustible, transporte en Granada, medicamentos, finanzas, tiempo, luz y juegos.',
           lang: 'es',
           categories: ['utilities', 'productivity', 'lifestyle'],
           theme_color: '#f5f5f5',
