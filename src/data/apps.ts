@@ -12,7 +12,8 @@ export type AppId =
   | 'biblioteca'
   | 'festivos'
   | 'prospecto'
-  | 'rito';
+  | 'rito'
+  | 'loteria';
 
 export interface SuiteApp {
   id: AppId;
@@ -169,6 +170,29 @@ export const SUITE_APPS: SuiteApp[] = [
       'calendario',
       'competiciones',
       'estadísticas',
+    ],
+  },
+  {
+    id: 'loteria',
+    name: 'Lotería by XivIoT',
+    url: 'https://xiviot.com/loteria',
+    description: 'Comprobación rápida de resultados, premios y sorteos oficiales de la Lotería SELAE.',
+    category: 'Sorteos SELAE',
+    route: '/loteria',
+    keywords: [
+      'loteria',
+      'lotería',
+      'selae',
+      'resultados',
+      'comprobar',
+      'sorteos',
+      'premios',
+      'décimo',
+      'decimo',
+      'primitiva',
+      'euromillones',
+      'bonoloto',
+      'navidad',
     ],
   },
 ];

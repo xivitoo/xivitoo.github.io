@@ -295,6 +295,26 @@ export function AppIcon({id}: {id: AppId}) {
           <path d="M3 20h18" />
         </svg>
       );
+
+    case 'loteria':
+      return (
+        <svg
+          className="h-6 w-6"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.85"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M3.5 8.5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v1.7a1.8 1.8 0 0 0 0 3.6v1.7a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-1.7a1.8 1.8 0 0 0 0-3.6V8.5Z" />
+          <path d="M9.2 6.8v1.6" />
+          <path d="M9.2 11.2v1.6" />
+          <path d="M9.2 15.6v1.6" />
+          <circle cx="15" cy="12" r="2.6" />
+        </svg>
+      );
   }
 }
 
@@ -532,6 +552,23 @@ export function AppCornerPattern({id}: {id: AppId}) {
           <circle cx="88" cy="88" r="3.5" fill="currentColor" />
           <circle cx="128" cy="108" r="3.5" fill="currentColor" />
           <circle cx="96" cy="128" r="3.5" fill="currentColor" />
+        </svg>
+      );
+
+    case 'loteria':
+      return (
+        <svg
+          className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          viewBox="0 0 160 160"
+          fill="none"
+          aria-hidden="true"
+        >
+          <circle cx="106" cy="106" r="42" stroke="currentColor" strokeWidth="1.5" strokeDasharray="5 4" />
+          <circle cx="94" cy="96" r="16" stroke="currentColor" strokeWidth="1.5" />
+          <circle cx="126" cy="94" r="14" stroke="currentColor" strokeWidth="1.5" />
+          <circle cx="110" cy="124" r="17" stroke="currentColor" strokeWidth="1.5" />
+          <circle cx="94" cy="96" r="6" stroke="currentColor" strokeWidth="1.5" />
+          <circle cx="110" cy="124" r="6" stroke="currentColor" strokeWidth="1.5" />
         </svg>
       );
   }
