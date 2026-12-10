@@ -360,6 +360,26 @@ export function AppIcon({id}: {id: AppId}) {
           <path d="M2 20h20" />
         </svg>
       );
+
+    case 'runas':
+      return (
+        <svg
+          className="h-6 w-6"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.85"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M12 2.5 19.5 7v10L12 21.5 4.5 17V7L12 2.5Z" />
+          <path d="M12 6.5v11" />
+          <path d="m8.5 10 3.5-3.5L15.5 10" />
+          <path d="m8.5 14 3.5 3.5 3.5-3.5" />
+          <circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none" />
+        </svg>
+      );
   }
 }
 
@@ -648,6 +668,23 @@ export function AppCornerPattern({id}: {id: AppId}) {
           <circle cx="64" cy="106" r="5" stroke="currentColor" strokeWidth="1.5" />
           <circle cx="96" cy="80" r="5" stroke="currentColor" strokeWidth="1.5" />
           <circle cx="132" cy="50" r="5" stroke="currentColor" strokeWidth="1.5" />
+        </svg>
+      );
+
+    case 'runas':
+      return (
+        <svg
+          className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          viewBox="0 0 160 160"
+          fill="none"
+          aria-hidden="true"
+        >
+          <circle cx="106" cy="106" r="46" stroke="currentColor" strokeWidth="1.5" strokeDasharray="5 4" />
+          <circle cx="106" cy="106" r="30" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M106 54 142 80v52l-36 26-36-26V80l36-26Z" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M106 70v72" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M84 94l22-18 22 18" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M84 118l22 18 22-18" stroke="currentColor" strokeWidth="1.5" />
         </svg>
       );
   }

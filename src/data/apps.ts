@@ -15,7 +15,8 @@ export type AppId =
   | 'rito'
   | 'loteria'
   | 'trenes'
-  | 'buses';
+  | 'buses'
+  | 'runas';
 
 export interface SuiteApp {
   id: AppId;
@@ -238,6 +239,27 @@ export const SUITE_APPS: SuiteApp[] = [
       'tiempo real',
       'trayectos',
       'estaciones',
+    ],
+  },
+  {
+    id: 'runas',
+    name: 'Runas by XivIoT',
+    url: 'https://xiviot.com/runas',
+    description: 'Runas y composiciones de los mejores jugadores de League of Legends listas para usar en tus partidas.',
+    category: 'League of Legends',
+    route: '/runas',
+    keywords: [
+      'runas',
+      'runes',
+      'league of legends',
+      'lol',
+      'builds',
+      'composiciones',
+      'objetos',
+      'campeones',
+      'probuilds',
+      'partidas',
+      'mejores jugadores',
     ],
   },
 ];
