@@ -13,7 +13,9 @@ export type AppId =
   | 'festivos'
   | 'prospecto'
   | 'rito'
-  | 'loteria';
+  | 'loteria'
+  | 'trenes'
+  | 'buses';
 
 export interface SuiteApp {
   id: AppId;
@@ -129,11 +131,11 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'biblioteca',
     name: 'Biblioteca by XivIoT',
-    url: 'https://xiviot.com/bilbioteca',
+    url: 'https://xiviot.com/biblioteca',
     description: 'Catálogo personal de libros con escáner ISBN, Open Library, notas, préstamos y acceso sin conexión.',
     category: 'Lectura y catálogo',
-    route: '/bilbioteca',
-    keywords: ['biblioteca', 'bilbioteca', 'libros', 'isbn', 'lectura', 'open library', 'préstamos', 'reseñas'],
+    route: '/biblioteca',
+    keywords: ['biblioteca', 'libros', 'isbn', 'lectura', 'open library', 'préstamos', 'reseñas'],
   },
   {
     id: 'festivos',
@@ -193,6 +195,49 @@ export const SUITE_APPS: SuiteApp[] = [
       'euromillones',
       'bonoloto',
       'navidad',
+    ],
+  },
+  {
+    id: 'trenes',
+    name: 'Trenes by XivIoT',
+    url: 'https://xiviot.com/trenes',
+    description: 'Seguimiento en tiempo real de trenes de Cercanías, Media Distancia y AVE con paradas, horarios e información.',
+    category: 'Ferrocarril en directo',
+    route: '/trenes',
+    keywords: [
+      'trenes',
+      'tren',
+      'cercanías',
+      'cercanias',
+      'media distancia',
+      'ave',
+      'renfe',
+      'adif',
+      'horarios',
+      'paradas',
+      'tiempo real',
+      'ferrocarril',
+    ],
+  },
+  {
+    id: 'buses',
+    name: 'Buses by XivIoT',
+    url: 'https://xiviot.com/buses',
+    description: 'Seguimiento en tiempo real de autobuses de la red Alsa con paradas, horarios e información de trayectos.',
+    category: 'Autobuses Alsa',
+    route: '/buses',
+    keywords: [
+      'buses',
+      'bus',
+      'autobuses',
+      'autobus',
+      'autobús',
+      'alsa',
+      'horarios',
+      'paradas',
+      'tiempo real',
+      'trayectos',
+      'estaciones',
     ],
   },
 ];

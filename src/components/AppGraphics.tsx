@@ -315,6 +315,51 @@ export function AppIcon({id}: {id: AppId}) {
           <circle cx="15" cy="12" r="2.6" />
         </svg>
       );
+
+    case 'trenes':
+      return (
+        <svg
+          className="h-6 w-6"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.85"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M7 5h5l1.5 2.5" />
+          <path d="M3 15V9.5a2 2 0 0 1 2-2h7c3.6 0 6.6 2.1 8.1 5.6.4.9-.3 1.9-1.3 1.9H3Z" />
+          <path d="M6 10.5h3" />
+          <path d="M11.5 10.5h4" />
+          <circle cx="7.5" cy="16.5" r="1.3" />
+          <circle cx="15.5" cy="16.5" r="1.3" />
+          <path d="M2.5 19h19" />
+        </svg>
+      );
+
+    case 'buses':
+      return (
+        <svg
+          className="h-6 w-6"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.85"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M4.8 16H3.5a1 1 0 0 1-1-1V8.5A2.5 2.5 0 0 1 5 6h12a2.5 2.5 0 0 1 2.4 1.8l1.1 3.7V15a1 1 0 0 1-1 1h-1.3" />
+          <path d="M8.8 16h5.4" />
+          <path d="M2.5 11.5h17.8" />
+          <path d="M7.5 6v5.5" />
+          <path d="M12.5 6v5.5" />
+          <circle cx="6.8" cy="16.5" r="2" />
+          <circle cx="16.2" cy="16.5" r="2" />
+          <path d="M2 20h20" />
+        </svg>
+      );
   }
 }
 
@@ -569,6 +614,40 @@ export function AppCornerPattern({id}: {id: AppId}) {
           <circle cx="110" cy="124" r="17" stroke="currentColor" strokeWidth="1.5" />
           <circle cx="94" cy="96" r="6" stroke="currentColor" strokeWidth="1.5" />
           <circle cx="110" cy="124" r="6" stroke="currentColor" strokeWidth="1.5" />
+        </svg>
+      );
+
+    case 'trenes':
+      return (
+        <svg
+          className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          viewBox="0 0 160 160"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path d="M30 144 144 30" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M56 144 144 56" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M40 120 68 148" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M62 98 90 126" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M84 76 112 104" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M106 54 134 82" stroke="currentColor" strokeWidth="1.5" />
+          <circle cx="100" cy="100" r="5" stroke="currentColor" strokeWidth="1.5" />
+        </svg>
+      );
+
+    case 'buses':
+      return (
+        <svg
+          className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          viewBox="0 0 160 160"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path d="M36 132c18-32 42-22 60-52s34-26 52-42" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M50 144c18-32 42-22 60-52s30-24 44-36" stroke="currentColor" strokeWidth="1.5" strokeDasharray="5 4" />
+          <circle cx="64" cy="106" r="5" stroke="currentColor" strokeWidth="1.5" />
+          <circle cx="96" cy="80" r="5" stroke="currentColor" strokeWidth="1.5" />
+          <circle cx="132" cy="50" r="5" stroke="currentColor" strokeWidth="1.5" />
         </svg>
       );
   }

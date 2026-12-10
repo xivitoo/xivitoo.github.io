@@ -67,8 +67,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://xiviot.com/bilbioteca</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://xiviot.com/biblioteca</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -93,6 +93,18 @@
   <url>
     <loc>https://xiviot.com/loteria</loc>
     <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://xiviot.com/trenes</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://xiviot.com/buses</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
