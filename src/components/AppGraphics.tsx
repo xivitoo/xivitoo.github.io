@@ -6,6 +6,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -28,6 +30,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -50,6 +54,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -70,6 +76,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -93,6 +101,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -113,6 +123,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -133,6 +145,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -154,6 +168,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -178,6 +194,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -196,6 +214,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -212,6 +232,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -234,6 +256,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -258,6 +282,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -278,6 +304,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -300,6 +328,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -320,6 +350,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -342,6 +374,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -365,6 +399,8 @@ export function AppIcon({id}: {id: AppId}) {
       return (
         <svg
           className="h-6 w-6"
+          width="24"
+          height="24"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -389,6 +425,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-6 -bottom-6 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -404,6 +442,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -420,6 +460,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -436,6 +478,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -454,6 +498,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -471,6 +517,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -490,6 +538,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -507,6 +557,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -525,6 +577,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -541,6 +595,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -555,6 +611,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -570,6 +628,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -590,6 +650,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -605,6 +667,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -624,6 +688,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -641,6 +707,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -659,6 +727,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"
@@ -675,6 +745,8 @@ export function AppCornerPattern({id}: {id: AppId}) {
       return (
         <svg
           className="pointer-events-none absolute -right-4 -bottom-4 h-40 w-40 text-neutral-950/[0.045] dark:text-white/[0.055] transition-transform duration-300 group-hover:scale-105"
+          width="160"
+          height="160"
           viewBox="0 0 160 160"
           fill="none"
           aria-hidden="true"

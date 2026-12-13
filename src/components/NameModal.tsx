@@ -84,6 +84,8 @@ export function NameModal({
           <img
             src={BRAND_LOGO_SRC}
             alt="Suite de aplicaciones by XivIoT"
+            width={56}
+            height={56}
             className="h-14 w-14 rounded-2xl bg-[#1c1c1c] object-cover ring-1 ring-black/10 dark:ring-white/15"
             referrerPolicy="no-referrer"
           />

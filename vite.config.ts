@@ -14,7 +14,8 @@ export default defineConfig(() => {
       VitePWA({
         registerType: 'autoUpdate',
         filename: 'sw.js',
-        manifestFilename: 'manifest.webmanifest',
+        manifestFilename: 'manifest.json',
+        includeManifestIcons: false,
         includeAssets: [
           'robots.txt',
           'sitemap.xml',
@@ -55,8 +56,11 @@ export default defineConfig(() => {
           ],
         },
         workbox: {
+          cacheId: 'xiviot-suite-v3',
+          skipWaiting: true,
+          clientsClaim: true,
           inlineWorkboxRuntime: true,
-          globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2,webmanifest}'],
+          globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2}'],
           globIgnores: ['**/node_modules/**/*', 'sw.js', 'workbox-*.js', 'assets/aistudio/_234AD56F*'],
           maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
           navigateFallback: '/index.html',
@@ -66,7 +70,7 @@ export default defineConfig(() => {
               urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
               handler: 'CacheFirst',
               options: {
-                cacheName: 'google-fonts-cache',
+                cacheName: 'google-fonts-cache-v3',
                 expiration: {
                   maxEntries: 10,
                   maxAgeSeconds: 60 * 60 * 24 * 365,
@@ -80,7 +84,7 @@ export default defineConfig(() => {
               urlPattern: /^https:\/\/fonts\.gstatic\.com\/.*/i,
               handler: 'CacheFirst',
               options: {
-                cacheName: 'gstatic-fonts-cache',
+                cacheName: 'gstatic-fonts-cache-v3',
                 expiration: {
                   maxEntries: 10,
                   maxAgeSeconds: 60 * 60 * 24 * 365,

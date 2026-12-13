@@ -44,11 +44,11 @@ export function WelcomeSection({userName, onEditName}: WelcomeSectionProps) {
   return (
     <section
       aria-label="Bienvenida"
-      className="rounded-2xl border border-neutral-200 bg-white p-5 sm:p-7 dark:border-neutral-800 dark:bg-[#171717]"
+      className="rounded-2xl border border-neutral-200 bg-white p-4 sm:p-7 dark:border-neutral-800 dark:bg-[#171717]"
     >
-      <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between sm:gap-5">
         <div className="min-w-0">
-          <h1 className="text-2xl font-bold tracking-tight text-neutral-950 dark:text-white sm:text-3xl [text-wrap:balance]">
+          <h1 className="text-xl font-bold tracking-tight text-neutral-950 dark:text-white sm:text-3xl [text-wrap:balance]">
             {cleanName ? (
               <>
                 {greeting},{' '}
@@ -66,7 +66,7 @@ export function WelcomeSection({userName, onEditName}: WelcomeSectionProps) {
             )}
           </h1>
 
-          <div className="mt-2.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-sm text-neutral-500 dark:text-neutral-400">
+          <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-neutral-500 dark:text-neutral-400 sm:mt-2.5 sm:gap-x-2.5 sm:text-sm">
             <span className="capitalize">{formattedDate}</span>
             <span aria-hidden="true">·</span>
             <time

@@ -147,7 +147,7 @@ function FeedbackItemCard({
         : 'border border-neutral-200 bg-neutral-50 text-neutral-700 dark:border-neutral-700 dark:bg-neutral-800/80 dark:text-neutral-300';
 
   return (
-    <article className="rounded-2xl border border-neutral-200 bg-white p-5 transition-colors dark:border-neutral-800 dark:bg-[#171717]">
+    <article className="rounded-2xl border border-neutral-200 bg-white p-4 transition-colors dark:border-neutral-800 dark:bg-[#171717] sm:p-5">
       <div className="flex flex-wrap items-start justify-between gap-2.5">
         <div className="flex flex-wrap items-center gap-2">
           <span className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-200 bg-neutral-50 px-2.5 py-1 text-xs font-medium text-neutral-700 dark:border-neutral-700 dark:bg-neutral-800/70 dark:text-neutral-300">
@@ -267,7 +267,7 @@ function FeedbackItemCard({
             Cambiar estado
           </p>
 
-          <div className="mt-2.5 grid grid-cols-3 gap-2">
+          <div className="mt-2.5 grid grid-cols-3 gap-1.5 sm:gap-2">
             {(['pendiente', 'resuelta', 'inviable'] as const).map((st) => {
               const meta = STATUS_META[st];
               const Icon = meta.icon;
@@ -281,7 +281,7 @@ function FeedbackItemCard({
                     setEditError(null);
                   }}
                   aria-pressed={selected}
-                  className={`flex min-h-[40px] items-center justify-center gap-1.5 rounded-xl border px-3 text-xs font-medium transition-colors ${
+                  className={`flex min-h-[42px] flex-col items-center justify-center gap-1 rounded-xl border px-1.5 py-1.5 text-[11px] font-medium transition-colors sm:flex-row sm:gap-1.5 sm:px-3 sm:text-xs ${
                     selected
                       ? 'border-neutral-950 bg-neutral-900 text-white dark:border-white dark:bg-white dark:text-neutral-950'
                       : 'border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-100 dark:border-neutral-700 dark:bg-[#171717] dark:text-neutral-300 dark:hover:bg-neutral-800'
@@ -497,7 +497,7 @@ export function FeedbackSection({userName}: FeedbackSectionProps) {
     <section
       id="sugerencias"
       aria-label="Sugerencias, errores y mejoras"
-      className="mt-10 border-t border-neutral-200/80 pt-8 dark:border-neutral-800/80"
+      className="mt-8 scroll-mt-20 border-t border-neutral-200/80 pt-7 dark:border-neutral-800/80 sm:mt-10 sm:pt-8"
     >
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
@@ -509,11 +509,11 @@ export function FeedbackSection({userName}: FeedbackSectionProps) {
           </p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex w-full flex-wrap items-center gap-2 sm:w-auto sm:shrink-0">
           <button
             type="button"
             onClick={handleOpenSubmit}
-            className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-neutral-900 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-neutral-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-950 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200 dark:focus-visible:ring-white"
+            className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 rounded-xl bg-neutral-900 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-neutral-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-950 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200 dark:focus-visible:ring-white sm:flex-initial"
           >
             <MessageSquarePlus className="h-4 w-4 shrink-0" aria-hidden="true" />
             <span>Enviar propuesta</span>
@@ -523,7 +523,7 @@ export function FeedbackSection({userName}: FeedbackSectionProps) {
             <button
               type="button"
               onClick={() => void signOutAdmin()}
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-neutral-200 bg-white px-3.5 py-2.5 text-xs font-medium text-neutral-800 transition-colors hover:bg-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-950 dark:border-neutral-800 dark:bg-[#171717] dark:text-neutral-200 dark:hover:bg-neutral-800 dark:focus-visible:ring-white"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-neutral-200 bg-white px-3.5 py-2.5 text-xs font-medium text-neutral-800 transition-colors hover:bg-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-950 dark:border-neutral-800 dark:bg-[#171717] dark:text-neutral-200 dark:hover:bg-neutral-800 dark:focus-visible:ring-white"
             >
               <LogOut className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>Salir admin</span>
@@ -535,7 +535,7 @@ export function FeedbackSection({userName}: FeedbackSectionProps) {
                 setAuthError(null);
                 setIsAdminModalOpen(true);
               }}
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-neutral-200 bg-white px-3.5 py-2.5 text-xs font-medium text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-neutral-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-950 dark:border-neutral-800 dark:bg-[#171717] dark:text-neutral-300 dark:hover:bg-neutral-800 dark:hover:text-white dark:focus-visible:ring-white"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-neutral-200 bg-white px-3.5 py-2.5 text-xs font-medium text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-neutral-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-950 dark:border-neutral-800 dark:bg-[#171717] dark:text-neutral-300 dark:hover:bg-neutral-800 dark:hover:text-white dark:focus-visible:ring-white"
             >
               <Lock className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               <span>Panel admin</span>
@@ -622,11 +622,11 @@ export function FeedbackSection({userName}: FeedbackSectionProps) {
       </div>
 
       {/* Type Filter Tabs */}
-      <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+      <div className="mt-4 flex flex-col items-stretch justify-between gap-2.5 sm:flex-row sm:items-center sm:gap-3">
         <div
           role="group"
           aria-label="Filtrar por tipo"
-          className="inline-flex flex-wrap items-center gap-1 rounded-xl border border-neutral-200 bg-white p-1 dark:border-neutral-800 dark:bg-[#171717]"
+          className="grid w-full grid-cols-2 gap-1 rounded-xl border border-neutral-200 bg-white p-1 dark:border-neutral-800 dark:bg-[#171717] sm:inline-flex sm:w-auto sm:items-center"
         >
           {(
             [
@@ -643,7 +643,7 @@ export function FeedbackSection({userName}: FeedbackSectionProps) {
                 type="button"
                 onClick={() => setTypeFilter(tab.id)}
                 aria-pressed={isActive}
-                className={`min-h-[36px] rounded-lg px-3 text-xs font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-950 dark:focus-visible:ring-white ${
+                className={`min-h-[36px] rounded-lg px-2.5 text-xs font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-950 dark:focus-visible:ring-white sm:px-3 ${
                   isActive
                     ? 'bg-neutral-900 text-white dark:bg-white dark:text-neutral-950'
                     : 'text-neutral-600 hover:text-neutral-950 dark:text-neutral-400 dark:hover:text-white'
@@ -726,12 +726,12 @@ export function FeedbackSection({userName}: FeedbackSectionProps) {
           role="dialog"
           aria-modal="true"
           aria-labelledby="feedback-modal-title"
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-3 backdrop-blur-sm sm:p-4"
           onClick={(e) => {
             if (e.target === e.currentTarget) setIsSubmitOpen(false);
           }}
         >
-          <div className="native-scroll max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-2xl border border-neutral-200 bg-white p-6 shadow-2xl dark:border-neutral-800 dark:bg-[#171717]">
+          <div className="native-scroll max-h-[90dvh] w-full max-w-lg overflow-y-auto rounded-2xl border border-neutral-200 bg-white p-5 shadow-2xl dark:border-neutral-800 dark:bg-[#171717] sm:p-6">
             <div className="flex items-start justify-between gap-4">
               <div>
                 <h3
@@ -759,7 +759,7 @@ export function FeedbackSection({userName}: FeedbackSectionProps) {
                 <span className="block text-xs font-medium text-neutral-700 dark:text-neutral-300">
                   Tipo de aviso
                 </span>
-                <div className="mt-1.5 grid grid-cols-3 gap-2">
+                <div className="mt-1.5 grid grid-cols-3 gap-1.5 sm:gap-2">
                   {(['sugerencia', 'error', 'mejora'] as const).map((typeKey) => {
                     const meta = TYPE_META[typeKey];
                     const Icon = meta.icon;
@@ -770,7 +770,7 @@ export function FeedbackSection({userName}: FeedbackSectionProps) {
                         type="button"
                         onClick={() => setFormType(typeKey)}
                         aria-pressed={selected}
-                        className={`flex min-h-[42px] items-center justify-center gap-1.5 rounded-xl border px-3 text-xs font-medium transition-colors ${
+                        className={`flex min-h-[44px] flex-col items-center justify-center gap-1 rounded-xl border px-1.5 py-1.5 text-[11px] font-medium transition-colors sm:flex-row sm:gap-1.5 sm:px-3 sm:text-xs ${
                           selected
                             ? 'border-neutral-950 bg-neutral-900 text-white dark:border-white dark:bg-white dark:text-neutral-950'
                             : 'border-neutral-200 bg-neutral-50 text-neutral-700 hover:bg-neutral-100 dark:border-neutral-800 dark:bg-[#111111] dark:text-neutral-300 dark:hover:bg-neutral-800'
@@ -888,18 +888,18 @@ export function FeedbackSection({userName}: FeedbackSectionProps) {
                 </p>
               )}
 
-              <div className="flex items-center justify-end gap-2 pt-1">
+              <div className="flex flex-col-reverse gap-2 pt-1 sm:flex-row sm:items-center sm:justify-end">
                 <button
                   type="button"
                   onClick={() => setIsSubmitOpen(false)}
-                  className="min-h-[44px] rounded-xl border border-neutral-200 bg-white px-4 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-100 dark:border-neutral-800 dark:bg-[#171717] dark:text-neutral-300 dark:hover:bg-neutral-800"
+                  className="min-h-[44px] w-full rounded-xl border border-neutral-200 bg-white px-4 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-100 dark:border-neutral-800 dark:bg-[#171717] dark:text-neutral-300 dark:hover:bg-neutral-800 sm:w-auto"
                 >
                   Cancelar
                 </button>
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-neutral-900 px-5 text-sm font-medium text-white transition-colors hover:bg-neutral-800 disabled:opacity-50 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200"
+                  className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl bg-neutral-900 px-5 text-sm font-medium text-white transition-colors hover:bg-neutral-800 disabled:opacity-50 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200 sm:w-auto"
                 >
                   <Send className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                   <span>{isSubmitting ? 'Enviando...' : 'Publicar'}</span>
@@ -916,12 +916,12 @@ export function FeedbackSection({userName}: FeedbackSectionProps) {
           role="dialog"
           aria-modal="true"
           aria-labelledby="admin-modal-title"
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-3 backdrop-blur-sm sm:p-4"
           onClick={(e) => {
             if (e.target === e.currentTarget) setIsAdminModalOpen(false);
           }}
         >
-          <div className="w-full max-w-md rounded-2xl border border-neutral-200 bg-white p-6 shadow-2xl dark:border-neutral-800 dark:bg-[#171717]">
+          <div className="w-full max-w-md rounded-2xl border border-neutral-200 bg-white p-5 shadow-2xl dark:border-neutral-800 dark:bg-[#171717] sm:p-6">
             <div className="flex items-start justify-between gap-4">
               <div className="flex items-center gap-3">
                 <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-neutral-900 text-white dark:bg-white dark:text-neutral-950">
@@ -992,11 +992,11 @@ export function FeedbackSection({userName}: FeedbackSectionProps) {
                   </p>
                 )}
 
-                <div className="flex items-center justify-end gap-2">
+                <div className="flex flex-col-reverse gap-2 sm:flex-row sm:items-center sm:justify-end">
                   <button
                     type="button"
                     onClick={() => setIsAdminModalOpen(false)}
-                    className="min-h-[44px] rounded-xl border border-neutral-200 bg-white px-4 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-100 dark:border-neutral-800 dark:bg-[#171717] dark:text-neutral-300 dark:hover:bg-neutral-800"
+                    className="min-h-[44px] w-full rounded-xl border border-neutral-200 bg-white px-4 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-100 dark:border-neutral-800 dark:bg-[#171717] dark:text-neutral-300 dark:hover:bg-neutral-800 sm:w-auto"
                   >
                     Cancelar
                   </button>
@@ -1004,7 +1004,7 @@ export function FeedbackSection({userName}: FeedbackSectionProps) {
                     type="button"
                     disabled={isSigningIn}
                     onClick={() => void handleGoogleSignIn()}
-                    className="min-h-[44px] rounded-xl bg-neutral-900 px-5 text-sm font-medium text-white transition-colors hover:bg-neutral-800 disabled:opacity-50 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200"
+                    className="min-h-[44px] w-full rounded-xl bg-neutral-900 px-5 text-sm font-medium text-white transition-colors hover:bg-neutral-800 disabled:opacity-50 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200 sm:w-auto"
                   >
                     {isSigningIn ? 'Iniciando sesión...' : 'Iniciar sesión con Google'}
                   </button>

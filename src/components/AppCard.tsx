@@ -18,7 +18,7 @@ export function AppCard({
   onLaunch,
 }: AppCardProps) {
   return (
-    <article className="group relative flex min-h-[196px] cursor-pointer flex-col justify-between overflow-hidden rounded-2xl border border-neutral-200 bg-white p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-neutral-400 dark:border-neutral-800 dark:bg-[#171717] dark:hover:border-neutral-600">
+    <article className="group relative flex min-h-[164px] cursor-pointer flex-col justify-between overflow-hidden rounded-2xl border border-neutral-200 bg-white p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-neutral-400 dark:border-neutral-800 dark:bg-[#171717] dark:hover:border-neutral-600 sm:min-h-[196px] sm:p-5">
       <a
         href={app.url}
         onClick={() => onLaunch(app.id)}
@@ -29,7 +29,7 @@ export function AppCard({
       <AppCornerPattern id={app.id} />
 
       <div className="pointer-events-none relative flex items-start justify-between gap-3">
-        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-neutral-950 text-white transition-transform duration-200 group-hover:scale-[1.03] dark:bg-white dark:text-neutral-950">
+        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-neutral-950 text-white transition-transform duration-200 group-hover:scale-[1.03] dark:bg-white dark:text-neutral-950 sm:h-12 sm:w-12">
           <AppIcon id={app.id} />
         </div>
 
@@ -73,7 +73,7 @@ export function AppCard({
         </div>
       </div>
 
-      <div className="pointer-events-none relative mt-5">
+      <div className="pointer-events-none relative mt-4 sm:mt-5">
         <h2 className="text-base font-semibold tracking-tight text-neutral-950 dark:text-neutral-50">
           {app.name}
         </h2>
@@ -82,7 +82,7 @@ export function AppCard({
         </p>
       </div>
 
-      <div className="pointer-events-none relative mt-5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-neutral-500 dark:text-neutral-400">
+      <div className="pointer-events-none relative mt-4 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-neutral-500 dark:text-neutral-400 sm:mt-5">
         <span>{app.category}</span>
         <span aria-hidden="true">·</span>
         <span className="font-mono tabular-nums text-neutral-700 dark:text-neutral-300">

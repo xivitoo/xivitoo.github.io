@@ -21,6 +21,11 @@
     user-select: text;
   }
 
+  html,
+  body {
+    overflow-x: clip;
+  }
+
   html {
     font-family: var(--font-sans);
     scroll-behavior: smooth;

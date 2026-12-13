@@ -34,7 +34,7 @@ import {
   type FeedbackType,
 } from '../types/feedback';
 
-const FEEDBACK_CACHE_KEY = 'xiviot-feedback-cache-v1';
+const FEEDBACK_CACHE_KEY = 'xiviot-feedback-cache-v2';
 
 function readCachedFeedback(): FeedbackItem[] {
   try {

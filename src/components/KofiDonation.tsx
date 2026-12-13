@@ -11,6 +11,8 @@ export function KofiCupIcon({className = 'h-4 w-4'}: {className?: string}) {
   return (
     <svg
       className={className}
+      width="16"
+      height="16"
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
@@ -99,7 +101,7 @@ export function KofiNotification() {
     <aside
       role="region"
       aria-label="Aviso de donación"
-      className="fixed inset-x-4 bottom-4 z-40 rounded-2xl border border-neutral-200 bg-white/95 p-4 shadow-xl backdrop-blur-md dark:border-neutral-800 dark:bg-[#171717]/95 sm:inset-x-auto sm:right-6 sm:bottom-6 sm:w-[348px]"
+      className="fixed inset-x-3 bottom-[max(1rem,env(safe-area-inset-bottom))] z-40 rounded-2xl border border-neutral-200 bg-white/95 p-4 shadow-xl backdrop-blur-md dark:border-neutral-800 dark:bg-[#171717]/95 sm:inset-x-auto sm:right-6 sm:bottom-6 sm:w-[348px]"
     >
       <div className="flex items-start gap-3">
         <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-neutral-950 text-white dark:bg-white dark:text-neutral-950">

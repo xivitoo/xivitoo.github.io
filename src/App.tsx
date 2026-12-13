@@ -187,7 +187,7 @@ export default function App() {
         onJumpToFeedback={handleJumpToFeedback}
       />
 
-      <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
+      <main className="mx-auto w-full max-w-5xl flex-1 px-3 py-4 sm:px-6 sm:py-8 lg:px-8">
         <WelcomeSection
           userName={userName}
           onEditName={() => setIsNameModalOpen(true)}
@@ -256,7 +256,7 @@ export default function App() {
           </div>
 
           {filteredApps.length > 0 ? (
-            <div className="mt-4 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-3.5 lg:grid-cols-3">
               {filteredApps.map((app) => (
                 <AppCard
                   key={app.id}
@@ -301,7 +301,7 @@ export default function App() {
         <FeedbackSection userName={userName} />
       </main>
 
-      <footer className="mx-auto flex w-full max-w-5xl flex-col gap-3 border-t border-neutral-200/80 px-4 py-5 text-xs text-neutral-500 dark:border-neutral-800/80 dark:text-neutral-400 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+      <footer className="mx-auto flex w-full max-w-5xl flex-col gap-3 border-t border-neutral-200/80 px-3 pt-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] text-xs text-neutral-500 dark:border-neutral-800/80 dark:text-neutral-400 sm:flex-row sm:items-center sm:justify-between sm:px-6 sm:py-5 lg:px-8">
         <div className="flex items-center gap-2.5">
           <img
             src={BRAND_LOGO_SRC}
@@ -319,14 +319,14 @@ export default function App() {
         <div className="flex flex-wrap items-center justify-between gap-4 sm:justify-end">
           <a
             href="#sugerencias"
-            className="transition-colors hover:text-neutral-950 dark:hover:text-white"
+            className="inline-flex min-h-[44px] items-center transition-colors hover:text-neutral-950 dark:hover:text-white"
           >
             Sugerencias
           </a>
           <KofiFooterButton />
           <a
             href="https://xiviot.com/"
-            className="font-mono tabular-nums transition-colors hover:text-neutral-950 dark:hover:text-white"
+            className="inline-flex min-h-[44px] items-center font-mono tabular-nums transition-colors hover:text-neutral-950 dark:hover:text-white"
           >
             xiviot.com
           </a>
@@ -339,7 +339,7 @@ export default function App() {
         <div
           role="status"
           aria-live="polite"
-          className="fixed bottom-4 left-4 z-40 flex items-center gap-2 rounded-xl border border-neutral-800 bg-neutral-900 px-3.5 py-2 text-xs font-medium text-white shadow-lg dark:border-neutral-200 dark:bg-white dark:text-neutral-950"
+          className="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] left-3 z-40 flex items-center gap-2 rounded-xl border border-neutral-800 bg-neutral-900 px-3.5 py-2 text-xs font-medium text-white shadow-lg dark:border-neutral-200 dark:bg-white dark:text-neutral-950 sm:left-4"
         >
           <WifiOff className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
           <span>Sin conexión · Suite en caché</span>
