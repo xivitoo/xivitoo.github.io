@@ -32,7 +32,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'combustible',
     name: 'Combustible by XivIoT',
-    url: 'https://xiviot.com/combustible',
+    url: 'https://xiviot.com/combustible/',
     description: 'Precios oficiales en España, gasolineras baratas y previsión a 7 días.',
     category: 'Movilidad y ahorro',
     route: '/combustible',
@@ -41,7 +41,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'transporte',
     name: 'Transporte Público Granada by XivIoT',
-    url: 'https://xiviot.com/transporte',
+    url: 'https://xiviot.com/transporte/',
     description: 'Líneas, paradas y tiempos de paso del transporte urbano y metropolitano en Granada.',
     category: 'Granada',
     route: '/transporte',
@@ -50,7 +50,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'radio',
     name: 'Radio by XivIoT',
-    url: 'https://xiviot.com/radio',
+    url: 'https://xiviot.com/radio/',
     description: 'Emisoras en directo, búsqueda global y reproducción continua.',
     category: 'Audio en directo',
     route: '/radio',
@@ -59,7 +59,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'juegos',
     name: 'Juegos by XivIoT',
-    url: 'https://xiviot.com/juegos',
+    url: 'https://xiviot.com/juegos/',
     description: 'Catálogo de juegos web minimalistas y partidas rápidas en cualquier dispositivo.',
     category: 'Entretenimiento',
     route: '/juegos',
@@ -68,7 +68,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'briscatro',
     name: 'Briscatro by XivIoT',
-    url: 'https://xiviot.com/briscatro',
+    url: 'https://xiviot.com/briscatro/',
     description: 'Juego de cartas táctico basado en la brisca española con combos, comodines y nuevas mecánicas.',
     category: 'Juego de cartas',
     route: '/briscatro',
@@ -77,7 +77,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'savedemocracy',
     name: 'Save Democracy by XivIoT',
-    url: 'https://xiviot.com/savedemocracy',
+    url: 'https://xiviot.com/savedemocracy/',
     description: 'Juego de rol y simulación política global al estilo Plague Inc. para expandir o defender la democracia.',
     category: 'Rol y simulación',
     route: '/savedemocracy',
@@ -96,7 +96,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'finanzas',
     name: 'Finanzas by XivIoT',
-    url: 'https://xiviot.com/finanzas',
+    url: 'https://xiviot.com/finanzas/',
     description: 'Control de gastos, ingresos, presupuestos y seguimiento financiero personal.',
     category: 'Economía personal',
     route: '/finanzas',
@@ -105,7 +105,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'luz',
     name: 'Luz by XivIoT',
-    url: 'https://xiviot.com/luz',
+    url: 'https://xiviot.com/luz/',
     description: 'Precio de la electricidad hora a hora, franjas baratas y calculadora de consumo sin conexión.',
     category: 'Energía y ahorro',
     route: '/luz',
@@ -114,7 +114,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'tiempo',
     name: 'Tiempo by XivIoT',
-    url: 'https://xiviot.com/tiempo',
+    url: 'https://xiviot.com/tiempo/',
     description: 'Previsión meteorológica minimalista con Open-Meteo, ciudades favoritas, viento, UV y caché offline.',
     category: 'Meteorología',
     route: '/tiempo',
@@ -123,7 +123,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'alimentos',
     name: 'Alimentos by XivIoT',
-    url: 'https://xiviot.com/alimentos',
+    url: 'https://xiviot.com/alimentos/',
     description: 'Escáner de códigos de barras con Open Food Facts, alertas de alérgenos e historial local para el súper.',
     category: 'Nutrición y compra',
     route: '/alimentos',
@@ -132,7 +132,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'biblioteca',
     name: 'Biblioteca by XivIoT',
-    url: 'https://xiviot.com/biblioteca',
+    url: 'https://xiviot.com/biblioteca/',
     description: 'Catálogo personal de libros con escáner ISBN, Open Library, notas, préstamos y acceso sin conexión.',
     category: 'Lectura y catálogo',
     route: '/biblioteca',
@@ -141,7 +141,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'festivos',
     name: 'Festivos by XivIoT',
-    url: 'https://xiviot.com/festivos',
+    url: 'https://xiviot.com/festivos/',
     description: 'Calendario anual de festivos nacionales, regionales y locales con detección de puentes y consulta offline.',
     category: 'Calendario y puentes',
     route: '/festivos',
@@ -150,7 +150,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'prospecto',
     name: 'Prospecto by XivIoT',
-    url: 'https://xiviot.com/prospecto',
+    url: 'https://xiviot.com/prospecto/',
     description: 'Consulta rápida y clara de prospectos y medicamentos.',
     category: 'Salud e información',
     route: '/prospecto',
@@ -159,7 +159,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'rito',
     name: 'Rito by XivIoT',
-    url: 'https://xiviot.com/rito',
+    url: 'https://xiviot.com/rito/',
     description: 'Calendario de competiciones, partidos y estadísticas de League of Legends y Valorant.',
     category: 'Esports y estadísticas',
     route: '/rito',
@@ -178,7 +178,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'loteria',
     name: 'Lotería by XivIoT',
-    url: 'https://xiviot.com/loteria',
+    url: 'https://xiviot.com/loteria/',
     description: 'Comprobación rápida de resultados, premios y sorteos oficiales de la Lotería SELAE.',
     category: 'Sorteos SELAE',
     route: '/loteria',
@@ -201,7 +201,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'trenes',
     name: 'Trenes by XivIoT',
-    url: 'https://xiviot.com/trenes',
+    url: 'https://xiviot.com/trenes/',
     description: 'Seguimiento en tiempo real de trenes de Cercanías, Media Distancia y AVE con paradas, horarios e información.',
     category: 'Ferrocarril en directo',
     route: '/trenes',
@@ -223,7 +223,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'buses',
     name: 'Buses by XivIoT',
-    url: 'https://xiviot.com/buses',
+    url: 'https://xiviot.com/buses/',
     description: 'Seguimiento en tiempo real de autobuses de la red Alsa con paradas, horarios e información de trayectos.',
     category: 'Autobuses Alsa',
     route: '/buses',
@@ -244,7 +244,7 @@ export const SUITE_APPS: SuiteApp[] = [
   {
     id: 'runas',
     name: 'Runas by XivIoT',
-    url: 'https://xiviot.com/runas',
+    url: 'https://xiviot.com/runas/',
     description: 'Runas y composiciones de los mejores jugadores de League of Legends listas para usar en tus partidas.',
     category: 'League of Legends',
     route: '/runas',

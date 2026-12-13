@@ -13,7 +13,7 @@ export default defineConfig(() => {
       tailwindcss(),
       VitePWA({
         registerType: 'autoUpdate',
-        filename: 'sw.js',
+        filename: 'suite-sw.js',
         manifestFilename: 'manifest.json',
         includeManifestIcons: false,
         includeAssets: [
@@ -56,12 +56,18 @@ export default defineConfig(() => {
           ],
         },
         workbox: {
-          cacheId: 'xiviot-suite-v4',
+          cacheId: 'xiviot-suite-v5',
           skipWaiting: true,
           clientsClaim: true,
           inlineWorkboxRuntime: true,
           globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2}'],
-          globIgnores: ['**/node_modules/**/*', 'sw.js', 'workbox-*.js', 'assets/aistudio/_234AD56F*'],
+          globIgnores: [
+            '**/node_modules/**/*',
+            'sw.js',
+            'suite-sw.js',
+            'workbox-*.js',
+            'assets/aistudio/_234AD56F*',
+          ],
           maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
           navigateFallback: '/index.html',
           navigateFallbackAllowlist: [/^\/(?:index\.html)?(?:\?.*)?$/],
@@ -71,7 +77,7 @@ export default defineConfig(() => {
               urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
               handler: 'CacheFirst',
               options: {
-                cacheName: 'google-fonts-cache-v4',
+                cacheName: 'google-fonts-cache-v5',
                 expiration: {
                   maxEntries: 10,
                   maxAgeSeconds: 60 * 60 * 24 * 365,
@@ -85,7 +91,7 @@ export default defineConfig(() => {
               urlPattern: /^https:\/\/fonts\.gstatic\.com\/.*/i,
               handler: 'CacheFirst',
               options: {
-                cacheName: 'gstatic-fonts-cache-v4',
+                cacheName: 'gstatic-fonts-cache-v5',
                 expiration: {
                   maxEntries: 10,
                   maxAgeSeconds: 60 * 60 * 24 * 365,
