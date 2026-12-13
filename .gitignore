@@ -6,3 +6,4 @@ coverage/
 *.log
 .env*
 !.env.example
+public/assets/aistudio/_234AD56F-7556-47AC-A6E1-F26B89E1D5B6__f1c0cde6.png

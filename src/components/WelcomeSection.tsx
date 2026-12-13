@@ -91,6 +91,8 @@ export function WelcomeSection({userName, onEditName}: WelcomeSectionProps) {
           <img
             src={BRAND_LOGO_SRC}
             alt="Suite de aplicaciones by XivIoT"
+            width={64}
+            height={64}
             className="h-16 w-16 rounded-2xl bg-[#1c1c1c] object-cover ring-1 ring-black/10 dark:ring-white/15"
             referrerPolicy="no-referrer"
           />

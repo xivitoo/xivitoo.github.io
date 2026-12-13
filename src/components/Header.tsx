@@ -33,6 +33,8 @@ export function Header({
           <img
             src={BRAND_LOGO_SRC}
             alt="Suite de aplicaciones by XivIoT"
+            width={44}
+            height={44}
             className="h-10 w-10 shrink-0 rounded-xl bg-[#1c1c1c] object-cover ring-1 ring-black/10 dark:ring-white/15 sm:h-11 sm:w-11"
             referrerPolicy="no-referrer"
           />

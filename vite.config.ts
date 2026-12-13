@@ -16,12 +16,8 @@ export default defineConfig(() => {
         filename: 'sw.js',
         manifestFilename: 'manifest.webmanifest',
         includeAssets: [
-          'favicon-32x32.png',
-          'apple-touch-icon.png',
-          'og-image.png',
           'robots.txt',
           'sitemap.xml',
-          'assets/aistudio/Black_White_Minimalist_SImple_Fashion_Store_Logo_7ceaecad.png',
         ],
         manifest: {
           id: '/',
@@ -59,7 +55,9 @@ export default defineConfig(() => {
           ],
         },
         workbox: {
+          inlineWorkboxRuntime: true,
           globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2,webmanifest}'],
+          globIgnores: ['**/node_modules/**/*', 'sw.js', 'workbox-*.js', 'assets/aistudio/_234AD56F*'],
           maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
           navigateFallback: '/index.html',
           cleanupOutdatedCaches: true,

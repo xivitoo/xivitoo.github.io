@@ -306,6 +306,8 @@ export default function App() {
           <img
             src={BRAND_LOGO_SRC}
             alt="Suite de aplicaciones by XivIoT"
+            width={24}
+            height={24}
             className="h-6 w-6 rounded-md bg-[#1c1c1c] object-cover ring-1 ring-black/10 dark:ring-white/15"
             referrerPolicy="no-referrer"
           />
