@@ -1,6 +1,7 @@
 import {Search, WifiOff, X} from 'lucide-react';
 import {useCallback, useMemo, useState} from 'react';
 import {AppCard} from './components/AppCard';
+import {FeedbackSection} from './components/FeedbackSection';
 import {BRAND_LOGO_SRC, Header} from './components/Header';
 import {IOSInstallModal} from './components/IOSInstallModal';
 import {KofiFooterButton, KofiNotification} from './components/KofiDonation';
@@ -165,6 +166,13 @@ export default function App() {
     return list;
   }, [searchQuery, filterMode, pinnedIds, recentMap]);
 
+  const handleJumpToFeedback = useCallback(() => {
+    const el = document.getElementById('sugerencias');
+    if (el) {
+      el.scrollIntoView({behavior: 'smooth', block: 'start'});
+    }
+  }, []);
+
   const canInstallPWA = !isInstalled && (isInstallable || isIOS);
 
   return (
@@ -176,6 +184,7 @@ export default function App() {
         hasName={!!userName.trim()}
         canInstallPWA={canInstallPWA}
         onInstallPWA={handleInstallPWA}
+        onJumpToFeedback={handleJumpToFeedback}
       />
 
       <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
@@ -288,6 +297,8 @@ export default function App() {
             </div>
           )}
         </section>
+
+        <FeedbackSection userName={userName} />
       </main>
 
       <footer className="mx-auto flex w-full max-w-5xl flex-col gap-3 border-t border-neutral-200/80 px-4 py-5 text-xs text-neutral-500 dark:border-neutral-800/80 dark:text-neutral-400 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
@@ -303,7 +314,13 @@ export default function App() {
           </span>
         </div>
 
-        <div className="flex items-center justify-between gap-4 sm:justify-end">
+        <div className="flex flex-wrap items-center justify-between gap-4 sm:justify-end">
+          <a
+            href="#sugerencias"
+            className="transition-colors hover:text-neutral-950 dark:hover:text-white"
+          >
+            Sugerencias
+          </a>
           <KofiFooterButton />
           <a
             href="https://xiviot.com/"

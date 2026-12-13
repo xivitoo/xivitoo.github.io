@@ -1,4 +1,4 @@
-import {Download, Moon, Sun, UserPen} from 'lucide-react';
+import {Download, MessageSquarePlus, Moon, Sun, UserPen} from 'lucide-react';
 import type {Theme} from '../hooks/useTheme';
 
 interface HeaderProps {
@@ -8,6 +8,7 @@ interface HeaderProps {
   hasName: boolean;
   canInstallPWA: boolean;
   onInstallPWA: () => void;
+  onJumpToFeedback: () => void;
 }
 
 export const BRAND_LOGO_SRC =
@@ -20,6 +21,7 @@ export function Header({
   hasName,
   canInstallPWA,
   onInstallPWA,
+  onJumpToFeedback,
 }: HeaderProps) {
   return (
     <header className="sticky top-0 z-30 border-b border-neutral-200/80 bg-neutral-100/85 backdrop-blur-md dark:border-neutral-800/80 dark:bg-[#0f0f0f]/85">
@@ -40,6 +42,16 @@ export function Header({
         </a>
 
         <div className="flex shrink-0 items-center gap-2">
+          <button
+            type="button"
+            onClick={onJumpToFeedback}
+            aria-label="Sugerencias, errores y mejoras"
+            title="Sugerencias, errores y mejoras"
+            className="flex h-11 w-11 items-center justify-center rounded-xl bg-white/80 text-neutral-800 ring-1 ring-black/10 backdrop-blur-md transition-colors duration-150 hover:bg-neutral-200/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-950 dark:bg-[#171717]/80 dark:text-neutral-200 dark:ring-white/15 dark:hover:bg-neutral-800 dark:focus-visible:ring-white"
+          >
+            <MessageSquarePlus className="h-[18px] w-[18px]" aria-hidden="true" />
+          </button>
+
           <button
             type="button"
             onClick={onOpenNameModal}

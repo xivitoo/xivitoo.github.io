@@ -1,0 +1,105 @@
+{
+  "entities": {
+    "FeedbackItem": {
+      "title": "FeedbackItem",
+      "description": "Public user-submitted suggestion, bug report, or improvement tracked with an admin-managed status and reason.",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["sugerencia", "error", "mejora"],
+          "description": "Category of the feedback entry."
+        },
+        "appId": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 32,
+          "pattern": "^[a-z0-9_\\-]+$",
+          "description": "Target app identifier ('general' or one of the suite app IDs)."
+        },
+        "title": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 100,
+          "description": "Short summary of the suggestion, bug, or improvement."
+        },
+        "description": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 1200,
+          "description": "Detailed explanation provided by the visitor."
+        },
+        "authorName": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 40,
+          "description": "Optional public display name or alias (never PII/email)."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["pendiente", "resuelta", "inviable"],
+          "description": "Resolution status controlled exclusively by the admin."
+        },
+        "statusReason": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 500,
+          "description": "Explanation from the admin; mandatory (>= 5 chars) when status is 'inviable'."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last-update timestamp."
+        }
+      },
+      "required": [
+        "type",
+        "appId",
+        "title",
+        "description",
+        "authorName",
+        "status",
+        "statusReason",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Trusted administrator UID marker document.",
+      "type": "object",
+      "properties": {
+        "role": {
+          "type": "string",
+          "enum": ["admin"],
+          "description": "Role marker."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp."
+        }
+      },
+      "required": ["role", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/feedback/{feedbackId}": {
+      "schema": {
+        "$ref": "#/entities/FeedbackItem"
+      },
+      "description": "Public board of suggestions, bugs, and improvements managed by the admin."
+    },
+    "/admins/{adminUid}": {
+      "schema": {
+        "$ref": "#/entities/AdminRecord"
+      },
+      "description": "Trusted admin role documents; read-only to the matching authenticated user, write-disabled from clients."
+    }
+  }
+}

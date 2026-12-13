@@ -28,7 +28,7 @@ export default defineConfig(() => {
           name: 'Suite de aplicaciones by XivIoT',
           short_name: 'XivIoT Suite',
           description:
-            'Suite de aplicaciones by XivIoT: 14 apps web gratuitas de radio, esports, combustible, transporte en Granada, medicamentos, finanzas, tiempo, luz y juegos.',
+            'Suite de aplicaciones by XivIoT: 18 apps web gratuitas de radio, esports, runas LoL, combustible, transporte en Granada, trenes, buses Alsa, lotería SELAE, medicamentos, finanzas, tiempo, luz y juegos.',
           lang: 'es',
           categories: ['utilities', 'productivity', 'lifestyle'],
           theme_color: '#f5f5f5',
@@ -60,6 +60,7 @@ export default defineConfig(() => {
         },
         workbox: {
           globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2,webmanifest}'],
+          maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
           navigateFallback: '/index.html',
           cleanupOutdatedCaches: true,
           runtimeCaching: [
@@ -114,6 +115,17 @@ export default defineConfig(() => {
         },
       },
     ],
+    build: {
+      rollupOptions: {
+        output: {
+          manualChunks(id) {
+            if (id.includes('node_modules/firebase') || id.includes('node_modules/@firebase')) {
+              return 'firebase';
+            }
+          },
+        },
+      },
+    },
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),

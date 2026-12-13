@@ -1,0 +1,125 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net (Default-Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Helper Primitives
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && (
+        (
+          request.auth.token.email == 'xivitoo14@gmail.com' &&
+          request.auth.token.email_verified == true
+        ) ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    // Validation Blueprint for FeedbackItem
+    function isValidFeedbackData(data) {
+      return data.keys().hasAll([
+        'type',
+        'appId',
+        'title',
+        'description',
+        'authorName',
+        'status',
+        'statusReason',
+        'createdAt',
+        'updatedAt'
+      ]) &&
+      data.keys().hasOnly([
+        'type',
+        'appId',
+        'title',
+        'description',
+        'authorName',
+        'status',
+        'statusReason',
+        'createdAt',
+        'updatedAt'
+      ]) &&
+      data.type in ['sugerencia', 'error', 'mejora'] &&
+      data.appId is string &&
+      data.appId.size() >= 2 &&
+      data.appId.size() <= 32 &&
+      data.appId.matches('^[a-z0-9_\\-]+$') &&
+      data.title is string &&
+      data.title.trim().size() >= 3 &&
+      data.title.size() <= 100 &&
+      data.description is string &&
+      data.description.trim().size() >= 5 &&
+      data.description.size() <= 1200 &&
+      data.authorName is string &&
+      data.authorName.size() <= 40 &&
+      data.status in ['pendiente', 'resuelta', 'inviable'] &&
+      data.statusReason is string &&
+      data.statusReason.size() <= 500 &&
+      (data.status != 'inviable' || data.statusReason.trim().size() >= 5) &&
+      data.createdAt is timestamp &&
+      data.updatedAt is timestamp;
+    }
+
+    // Public Connectivity Probe (read-only single doc for testConnection())
+    match /test/connection {
+      allow get: if true;
+      allow list, write: if false;
+    }
+
+    // Trusted Admin Role Markers (read-only for self, never writable from client)
+    match /admins/{adminUid} {
+      allow get: if isSignedIn() && isValidId(adminUid) && request.auth.uid == adminUid;
+      allow list, create, update, delete: if false;
+    }
+
+    // Public Feedback Board (suggestions, bugs, improvements)
+    match /feedback/{feedbackId} {
+      // Public non-PII board: anyone can view single items or bounded lists
+      allow get: if isValidId(feedbackId);
+      allow list: if resource.data.status in ['pendiente', 'resuelta', 'inviable'];
+
+      // Any visitor can submit a new suggestion, bug, or improvement as 'pendiente'
+      allow create: if isValidId(feedbackId) &&
+        isValidFeedbackData(incoming()) &&
+        incoming().status == 'pendiente' &&
+        incoming().statusReason == '' &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+
+      // Only the verified admin can change status/reason (with mandatory reason for 'inviable')
+      allow update: if isValidId(feedbackId) &&
+        isValidFeedbackData(incoming()) &&
+        isAdmin() &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['status', 'statusReason', 'updatedAt']) &&
+        incoming().type == existing().type &&
+        incoming().appId == existing().appId &&
+        incoming().title == existing().title &&
+        incoming().description == existing().description &&
+        incoming().authorName == existing().authorName &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time;
+
+      // Only the verified admin can delete spam/invalid entries
+      allow delete: if isValidId(feedbackId) && isAdmin();
+    }
+  }
+}
