@@ -56,7 +56,7 @@ export default defineConfig(() => {
           ],
         },
         workbox: {
-          cacheId: 'xiviot-suite-v3',
+          cacheId: 'xiviot-suite-v4',
           skipWaiting: true,
           clientsClaim: true,
           inlineWorkboxRuntime: true,
@@ -64,13 +64,14 @@ export default defineConfig(() => {
           globIgnores: ['**/node_modules/**/*', 'sw.js', 'workbox-*.js', 'assets/aistudio/_234AD56F*'],
           maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
           navigateFallback: '/index.html',
+          navigateFallbackAllowlist: [/^\/(?:index\.html)?(?:\?.*)?$/],
           cleanupOutdatedCaches: true,
           runtimeCaching: [
             {
               urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
               handler: 'CacheFirst',
               options: {
-                cacheName: 'google-fonts-cache-v3',
+                cacheName: 'google-fonts-cache-v4',
                 expiration: {
                   maxEntries: 10,
                   maxAgeSeconds: 60 * 60 * 24 * 365,
@@ -84,7 +85,7 @@ export default defineConfig(() => {
               urlPattern: /^https:\/\/fonts\.gstatic\.com\/.*/i,
               handler: 'CacheFirst',
               options: {
-                cacheName: 'gstatic-fonts-cache-v3',
+                cacheName: 'gstatic-fonts-cache-v4',
                 expiration: {
                   maxEntries: 10,
                   maxAgeSeconds: 60 * 60 * 24 * 365,
